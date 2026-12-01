@@ -1,0 +1,10 @@
+count 1370 maxid 1850005400
+1029000750 トーリスリッター(EX) | Todesritter (EX) 5 1
+1029002350 クィン・マンサ(アンネローゼ・ローゼンハイン機)(EX) | Annerose Rosenheim's Quin Mantha (EX) 5 2
+1029000210 ペイルライダー(陸戦重装仕様) | Pale Rider (Ground Heavy Equipment Type) 4 3
+1029000300 ペイルライダー(空間戦仕様) | Pale Rider (Space Type) 4 3
+1029000510 ペイルライダー・キャバルリー | Pale Rider Cavalry 4 2
+1029001310 ペイルライダー(ヴィンセント・グライスナー機) | Vincent Gleissner's Pale Rider 4 3
+1095003400 クィン・マンサ | Quin Mantha 4 2
+1095003460 クィン・マンサ | Quin Mantha 4 3
+1029000200 ペイルライダー(陸戦重装仕様) | Pale Rider (Ground Heavy Equipment Type) 3 2
