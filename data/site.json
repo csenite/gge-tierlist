@@ -5,7 +5,7 @@
    "tab": "UR",
    "title": "Strongest UR units (high difficulty)",
    "url": "https://game8.jp/ggene-eternal/682964",
-   "updated": "Nov 18, 2026",
+   "updated": "Dec 1, 2026",
    "about": [
     "This is Game8's main tier table for UR units (including their EX forms) in high-difficulty content. It has 91 units. Tiers run from SSS (Tier 0) down to D (Tier 6). Higher-tier units have better firepower or survivability and can be used in more quests.",
     "Each role is judged on its own terms. Attack units are rated on single-hit damage. Support units are rated on how many range-5 debuff weapons they carry and on their abilities. Defense units are rated on shields, damage reduction and similar defensive tools.",
@@ -22,11 +22,17 @@
     "Best in Master League Season 18: V2 Assault Buster Gundam, Altron Gundam (EW) and God Gundam, since Unstoppable and Red are boosted this season. For a Red lineup, Char Aznable (UR, Support, CCA-MSV) raises the ATK and DEF of Red units in the same squad by 7%, so a team built around Nightingale (UR, Support) is also recommended."
    ],
    "new": [
-    "Hydra Gundam",
-    "Gundam Griepe"
+    "Todesritter",
+    "Annerose Rosenheim's Quin Mantha"
    ],
    "tiers": {
     "SSS": [
+     {
+      "n": "Todesritter",
+      "t": "UR ATK",
+      "i": "13282585/530b1d4cc4d8dedfeccbae8b080e6eb1.webp",
+      "b": "L"
+     },
      {
       "n": "Reborns Gundam",
       "t": "UR SUP",
@@ -172,7 +178,8 @@
      {
       "n": "Hydra Gundam",
       "t": "UR ATK",
-      "i": "13220321/918b652e8c73cdcfd06957e5e6af381d.webp"
+      "i": "13220321/918b652e8c73cdcfd06957e5e6af381d.webp",
+      "b": "N"
      },
      {
       "n": "Dijeh (Char Aznable)",
@@ -309,9 +316,16 @@
     ],
     "A": [
      {
+      "n": "Annerose Rosenheim's Quin Mantha",
+      "t": "UR DEF",
+      "i": "13282586/3b54ca27d03cbf6b59b0917c1196dd9d.webp",
+      "b": "N"
+     },
+     {
       "n": "Gundam Griepe",
       "t": "UR DEF",
-      "i": "13220325/97b9a18d3cd1ba06320bc650500dd79e.webp"
+      "i": "13220325/97b9a18d3cd1ba06320bc650500dd79e.webp",
+      "b": "N"
      },
      {
       "n": "Infinite Justice Gundam",
@@ -603,7 +617,7 @@
    "tab": "SSR dev & events",
    "title": "Strongest SSR units (development & events)",
    "url": "https://game8.jp/ggene-eternal/685124",
-   "updated": "Nov 18, 2026",
+   "updated": "Dec 1, 2026",
    "about": [
     "Game8's ranking of SSR-rarity units. Useful for picking which SSRs to build before you have many EX or UR units.",
     "Game8 splits this ranking in two. This tab covers units you get from Development or events. Gacha SSRs are on the SSR gacha tab.",
@@ -616,10 +630,10 @@
     "Earlier G-UNIT additions: Hydra Gundam (SSR, Support), Gundam Aesculapius (PX Mode) (SSR, Support) and Gundam Burnlapius (PX Mode) (SSR, Attack) are at S, Gundam L.O. Booster (SSR, Defense) and Gundam Griepe (SSR, Attack) are at A, and Gundam Burnlapius (SSR, Defense) is at B."
    ],
    "new": [
-    "Hydra Gundam",
-    "Gundam L.O. Booster",
-    "Gundam Griepe",
-    "Gundam Burnlapius"
+    "Pale Rider (Space Type)",
+    "Pale Rider (Ground Heavy Equipment Type)",
+    "Nu Gundam (Double Fin Funnels)",
+    "Destiny Impulse R"
    ],
    "tiers": {
     "SSS": [
@@ -1131,6 +1145,26 @@
       "n": "Hydra Gundam",
       "t": "",
       "i": "13220669/b3254a028e1e1a83b2dc144c8646490d.webp"
+     },
+     {
+      "n": "Pale Rider (Space Type)",
+      "t": "",
+      "i": "13283447/f972aa890a9acf73c53253c222aa6953.webp"
+     },
+     {
+      "n": "Pale Rider (Ground Heavy Equipment Type)",
+      "t": "",
+      "i": "13283449/084bed8cd400a2767cf7689d9a5e3729.webp"
+     },
+     {
+      "n": "Nu Gundam (Double Fin Funnels)",
+      "t": "",
+      "i": "13283482/b4afa115bf0c3bab5cc142960cd906dd.webp"
+     },
+     {
+      "n": "Destiny Impulse R",
+      "t": "",
+      "i": "13283492/15904d98c385c47b20930bc787826e7e.webp"
      }
     ],
     "A": [
@@ -1796,7 +1830,7 @@
    "tab": "SSR gacha",
    "title": "Strongest SSR gacha units",
    "url": "https://game8.jp/ggene-eternal/685124",
-   "updated": "Nov 18, 2026",
+   "updated": "Dec 1, 2026",
    "about": [
     "The gacha half of Game8's SSR ranking. These are SSR units you pull from banners rather than build through Development or get from events.",
     "Game8 shows this table under the Gacha tab of the same SSR ranking page."
@@ -1805,8 +1839,9 @@
     "Game8 gives no per-tier reasons for this table. The latest additions this update all landed in the Development & events list."
    ],
    "new": [
-    "Gundam Aesculapius (PX Mode)",
-    "Gundam Burnlapius (PX Mode)"
+    "Pale Rider Cavalry",
+    "Vincent Gleissner's Pale Rider",
+    "Efreet Schneid"
    ],
    "tiers": {
     "SSS": [
@@ -1978,6 +2013,11 @@
       "n": "Gundam Burnlapius (PX Mode)",
       "t": "",
       "i": "13220329/1fba42041c8812fda8410ed3bd6b699a.webp"
+     },
+     {
+      "n": "Pale Rider Cavalry",
+      "t": "",
+      "i": "13282933/8444b346221113e4993d9d80c32bd5c8.webp"
      }
     ],
     "A": [
@@ -2150,6 +2190,11 @@
       "n": "Bruckeng (Lupe Cineau)",
       "t": "SSR SUP",
       "i": "13044873/dd943ee0fd171c9172dc7037c9c4b36a.webp"
+     },
+     {
+      "n": "Vincent Gleissner's Pale Rider",
+      "t": "",
+      "i": "13282934/58254b6e16d8a93c53b3e73b119e90ae.webp"
      }
     ],
     "B": [
@@ -2307,6 +2352,11 @@
       "n": "Rig Shokew (Imperial Guard)",
       "t": "SSR DEF",
       "i": "13044872/0bb60ade9a79207b9516338c9e68cf1a.webp"
+     },
+     {
+      "n": "Efreet Schneid",
+      "t": "",
+      "i": "13282931/6cecd36d4fd6daa99174b98b66c34c7a.webp"
      }
     ],
     "C": [
@@ -2498,7 +2548,7 @@
    "tab": "Development",
    "title": "Best units to develop",
    "url": "https://game8.jp/ggene-eternal/684941",
-   "updated": "Nov 18, 2026",
+   "updated": "Dec 1, 2026",
    "about": [
     "Priority list for regular and event Development (turning units you own into new ones through the development tree).",
     "Develop high-firepower Attack units first, such as 00 Raiser (Final Battle) and Phenex (Destroy Mode). If you are short on damage dealers, work through Tier 0 first.",
@@ -2512,10 +2562,9 @@
     "Units with wide MAP weapons are also recommended. MAP weapons are useful for hitting several enemies at once, so check whether a unit has one before developing it."
    ],
    "new": [
-    "Hydra Gundam",
-    "Gundam L.O. Booster",
-    "Gundam Griepe",
-    "Gundam Burnlapius"
+    "Pale Rider (Space Type)",
+    "Pale Rider (Ground Heavy Equipment Type)",
+    "Destiny Impulse R"
    ],
    "tiers": {
     "SSS": [
@@ -2724,19 +2773,9 @@
     ],
     "S": [
      {
-      "n": "Gundam F91",
-      "t": "SSR SUP",
-      "i": "12707456/54dc7a29661ad75b5273cdc75c89330a.webp"
-     },
-     {
-      "n": "Gundam Leopard Destroy",
-      "t": "SSR ATK",
-      "i": "12254691/b73d16bae351903e809b7d29310b143a.webp"
-     },
-     {
-      "n": "Gundam Virsago Chest Break",
-      "t": "SSR ATK",
-      "i": "12254693/257c2b4d0a12ede2e80be5905324f903.webp"
+      "n": "Swordsman Zeta Gundam",
+      "t": "SD SSR DEF",
+      "i": "12892208/292c24f5dc2c62bb7fc59405728fdc86.webp"
      },
      {
       "n": "Hyperion Gundam",
@@ -2784,9 +2823,9 @@
       "i": "12565173/7006754a2c045ebf35f6d6de593f103b.webp"
      },
      {
-      "n": "Gundam Double X",
-      "t": "SSR DEF",
-      "i": "12254687/e4b2ed6e1835ea2fab6fb129a772085b.webp"
+      "n": "Gundam F91",
+      "t": "SSR SUP",
+      "i": "12707456/54dc7a29661ad75b5273cdc75c89330a.webp"
      },
      {
       "n": "Rafflesia",
@@ -2794,9 +2833,9 @@
       "i": "12707455/470f4aeadc220774854b5dbe245ad495.webp"
      },
      {
-      "n": "Swordsman Zeta Gundam",
-      "t": "SD SSR DEF",
-      "i": "12892208/292c24f5dc2c62bb7fc59405728fdc86.webp"
+      "n": "Gundam Virsago Chest Break",
+      "t": "SSR ATK",
+      "i": "12254693/257c2b4d0a12ede2e80be5905324f903.webp"
      },
      {
       "n": "Gundam Astraea Type-F2",
@@ -2839,9 +2878,24 @@
       "i": "13220669/b3254a028e1e1a83b2dc144c8646490d.webp"
      },
      {
-      "n": "God Gundam",
-      "t": "SSR DEF",
-      "i": "11817042/a8a92b49aa276ce54ea53a105c9b246b.webp"
+      "n": "Pale Rider (Space Type)",
+      "t": "",
+      "i": "13283447/f972aa890a9acf73c53253c222aa6953.webp"
+     },
+     {
+      "n": "Pale Rider (Ground Heavy Equipment Type)",
+      "t": "",
+      "i": "13283449/084bed8cd400a2767cf7689d9a5e3729.webp"
+     },
+     {
+      "n": "Destiny Impulse R",
+      "t": "",
+      "i": "13283492/15904d98c385c47b20930bc787826e7e.webp"
+     },
+     {
+      "n": "Grand Master Gundam",
+      "t": "SUP",
+      "i": "11817043/3deb8045a74917e436e6bacbe201b014.webp"
      },
      {
       "n": "Zeta Gundam",
@@ -2894,14 +2948,14 @@
       "i": "11783809/cf3ed38a21d5549a368bc0b166ed1b2c.webp"
      },
      {
+      "n": "God Gundam",
+      "t": "SSR DEF",
+      "i": "11817042/a8a92b49aa276ce54ea53a105c9b246b.webp"
+     },
+     {
       "n": "Master Gundam",
       "t": "ATK",
       "i": "11273590/d8e3ea03da0fb259f8f3598f73f08b2e.png"
-     },
-     {
-      "n": "Grand Master Gundam",
-      "t": "SUP",
-      "i": "11817043/3deb8045a74917e436e6bacbe201b014.webp"
      },
      {
       "n": "Kshatriya Repaired",
@@ -2947,6 +3001,16 @@
       "n": "Gundam Airmaster Burst",
       "t": "SSR SUP",
       "i": "12254683/9dd0964ad0c0f82bc8f8f6309f9c61cb.webp"
+     },
+     {
+      "n": "Gundam Double X",
+      "t": "SSR DEF",
+      "i": "12254687/e4b2ed6e1835ea2fab6fb129a772085b.webp"
+     },
+     {
+      "n": "Gundam Leopard Destroy",
+      "t": "SSR ATK",
+      "i": "12254691/b73d16bae351903e809b7d29310b143a.webp"
      }
     ],
     "A": [
@@ -3581,7 +3645,7 @@
    "tab": "SP upgrade",
    "title": "Best units to SP upgrade",
    "url": "https://game8.jp/ggene-eternal/684033",
-   "updated": "Nov 18, 2026",
+   "updated": "Dec 1, 2026",
    "about": [
     "Which units to SP-upgrade first. Game8 ranks Attack, Support and Defense units in separate tables; here they share one tier list, Attack first in each tier. Use the type filter to see one role.",
     "Rarity tags are left off on this list because Game8 doesn't show them here."
@@ -3597,12 +3661,12 @@
     "For hard Eternal Road stages, focus on Attack units, since they deal the most damage. Defense units also gain survivability from their stat boosts, so the best approach is usually to SP-upgrade the units you can't clear Eternal Road without."
    ],
    "new": [
-    "Gundam Burnlapius (PX Mode)",
-    "Gundam Griepe",
-    "Hydra Gundam",
-    "Gundam Aesculapius (PX Mode)",
-    "Gundam L.O. Booster",
-    "Gundam Burnlapius"
+    "Pale Rider (Ground Heavy Equipment Type)",
+    "Nu Gundam (Double Fin Funnels)",
+    "Vincent Gleissner's Pale Rider",
+    "Pale Rider (Space Type)",
+    "Pale Rider Cavalry",
+    "Destiny Impulse R"
    ],
    "groups": {
     "ATK": {
@@ -3814,9 +3878,14 @@
      ],
      "A": [
       {
-       "n": "Gundam Schwarzette",
+       "n": "Big Rang",
        "t": "",
-       "i": "12162409/1dfc33073390441572b3de21a5f1bc60.webp"
+       "i": "12214505/2462e6698a04a9ff2903811491241914.webp"
+      },
+      {
+       "n": "Pale Rider (Ground Heavy Equipment Type)",
+       "t": "",
+       "i": "13283449/084bed8cd400a2767cf7689d9a5e3729.webp"
       },
       {
        "n": "Gottratan",
@@ -3879,14 +3948,14 @@
        "i": "12254691/b73d16bae351903e809b7d29310b143a.webp"
       },
       {
-       "n": "Big Rang",
-       "t": "",
-       "i": "12214505/2462e6698a04a9ff2903811491241914.webp"
-      },
-      {
        "n": "Red Warrior",
        "t": "",
        "i": "11264858/a911ba7b6fc13059935fdd40f0187d22.jpeg"
+      },
+      {
+       "n": "Gundam Schwarzette",
+       "t": "",
+       "i": "12162409/1dfc33073390441572b3de21a5f1bc60.webp"
       },
       {
        "n": "Infinite Justice Gundam",
@@ -4220,6 +4289,11 @@
        "n": "Quin Mantha",
        "t": "",
        "i": "12994496/4d930ffa9f04d23999bc2e02c0daa224.webp"
+      },
+      {
+       "n": "Nu Gundam (Double Fin Funnels)",
+       "t": "",
+       "i": "13283482/b4afa115bf0c3bab5cc142960cd906dd.webp"
       }
      ],
      "SS": [
@@ -4363,9 +4437,19 @@
      ],
      "A": [
       {
-       "n": "Gundam AGE-2 Artimes",
+       "n": "Chronos",
        "t": "",
-       "i": "12353384/167aa032bc74419f49bae2e3668614c8.webp"
+       "i": "12353380/11020836bade2fcc2614b62e8dafa05f.webp"
+      },
+      {
+       "n": "Vincent Gleissner's Pale Rider",
+       "t": "",
+       "i": "13282934/58254b6e16d8a93c53b3e73b119e90ae.webp"
+      },
+      {
+       "n": "Pale Rider (Space Type)",
+       "t": "",
+       "i": "13283447/f972aa890a9acf73c53253c222aa6953.webp"
       },
       {
        "n": "Dark Gundam Jr.",
@@ -4408,14 +4492,14 @@
        "i": "12444088/1ae13d130e5560700f431db2223c8ff7.webp"
       },
       {
-       "n": "Chronos",
-       "t": "",
-       "i": "12353380/11020836bade2fcc2614b62e8dafa05f.webp"
-      },
-      {
        "n": "Zeong",
        "t": "",
        "i": "11272559/7f9c99d49a9c92bca3935e27d20777ad.png"
+      },
+      {
+       "n": "Gundam AGE-2 Artimes",
+       "t": "",
+       "i": "12353384/167aa032bc74419f49bae2e3668614c8.webp"
       },
       {
        "n": "Gundam AGE-1 Spallow",
@@ -4733,6 +4817,16 @@
        "n": "GM Sniper II (White Dingo Team)",
        "t": "",
        "i": "13103587/4471b7ac7a944144a50d33a09f65eb14.webp"
+      },
+      {
+       "n": "Pale Rider Cavalry",
+       "t": "",
+       "i": "13282933/8444b346221113e4993d9d80c32bd5c8.webp"
+      },
+      {
+       "n": "Destiny Impulse R",
+       "t": "",
+       "i": "13283492/15904d98c385c47b20930bc787826e7e.webp"
       }
      ],
      "A": [
@@ -4989,7 +5083,7 @@
    "tab": "SSP upgrade",
    "title": "Best units to SSP upgrade",
    "url": "https://game8.jp/ggene-eternal/750190",
-   "updated": "Nov 18, 2026",
+   "updated": "Dec 1, 2026",
    "about": [
     "Which units to SSP-upgrade first. Game8 ranks Attack, Support and Defense units in separate tables; here they share one tier list, Attack first in each tier. Use the type filter to see one role.",
     "Game8 doesn't label the three tables. Each was matched to a role by the role tags of the units inside it."
@@ -5008,12 +5102,13 @@
     "Support units that reach range 6 after SSP upgrading are also good picks. They can debuff without taking counterattacks, so you can spend the SP normally used for Range Boost on firepower or accuracy. No current UR unit has a range-6 weapon apart from character or tension conditions, so if you already have strong attack units, support units are good SSP candidates too."
    ],
    "new": [
-    "Gundam Burnlapius (PX Mode)",
-    "Gundam Griepe",
-    "Gundam Aesculapius (PX Mode)",
-    "Hydra Gundam",
-    "Gundam L.O. Booster",
-    "Gundam Burnlapius"
+    "Pale Rider (Ground Heavy Equipment Type)",
+    "Efreet Schneid",
+    "Pale Rider (Space Type)",
+    "Nu Gundam (Double Fin Funnels)",
+    "Vincent Gleissner's Pale Rider",
+    "Pale Rider Cavalry",
+    "Destiny Impulse R"
    ],
    "groups": {
     "ATK": {
@@ -5093,9 +5188,14 @@
      ],
      "S": [
       {
-       "n": "Reborns Gundam",
+       "n": "Gundam Deathscythe Hell (EW)",
        "t": "SSR ATK",
-       "i": "12444084/f005d46ce975390b748540e78367a7dd.webp"
+       "i": "12444395/e1ff58b7646ce429a00f61becd59f856.webp"
+      },
+      {
+       "n": "Pale Rider (Ground Heavy Equipment Type)",
+       "t": "",
+       "i": "13283449/084bed8cd400a2767cf7689d9a5e3729.webp"
       },
       {
        "n": "Gundam Burnlapius (PX Mode)",
@@ -5128,14 +5228,14 @@
        "i": "12530677/2dfe269a382e064dae8c1a49b6f7488f.webp"
       },
       {
-       "n": "Gundam Deathscythe Hell (EW)",
-       "t": "SSR ATK",
-       "i": "12444395/e1ff58b7646ce429a00f61becd59f856.webp"
-      },
-      {
        "n": "G-3 Gundam",
        "t": "",
        "i": "11272558/95f92d8b31b7bcc2872e4468225a50df.png"
+      },
+      {
+       "n": "Reborns Gundam",
+       "t": "SSR ATK",
+       "i": "12444084/f005d46ce975390b748540e78367a7dd.webp"
       },
       {
        "n": "Gundam AGE-2 Double Bullet",
@@ -5310,6 +5410,11 @@
        "n": "Zeydra",
        "t": "SSR ATK",
        "i": "12353382/0ce7b7e3c07987daa9af2fd6aedc692a.webp"
+      },
+      {
+       "n": "Efreet Schneid",
+       "t": "",
+       "i": "13282931/6cecd36d4fd6daa99174b98b66c34c7a.webp"
       },
       {
        "n": "Gundam Griepe",
@@ -5643,6 +5748,16 @@
        "n": "Sorcerer ν Gundam",
        "t": "SD SSR SUP",
        "i": "12892210/3da80684df2bccb51ab995b2a25eb385.webp"
+      },
+      {
+       "n": "Pale Rider (Space Type)",
+       "t": "",
+       "i": "13283447/f972aa890a9acf73c53253c222aa6953.webp"
+      },
+      {
+       "n": "Nu Gundam (Double Fin Funnels)",
+       "t": "",
+       "i": "13283482/b4afa115bf0c3bab5cc142960cd906dd.webp"
       }
      ],
      "S": [
@@ -5650,6 +5765,11 @@
        "n": "Gundam Heavyarms Custom (EW)",
        "t": "SSR SUP",
        "i": "12444387/db09acef27222b177571c283690cd159.webp"
+      },
+      {
+       "n": "Vincent Gleissner's Pale Rider",
+       "t": "",
+       "i": "13282934/58254b6e16d8a93c53b3e73b119e90ae.webp"
       },
       {
        "n": "Gundam Aesculapius (PX Mode)",
@@ -6076,9 +6196,14 @@
      ],
      "S": [
       {
-       "n": "Unicorn Gundam (Destroy Mode)",
-       "t": "SSR",
-       "i": "11817037/afe4902146a3e952e9efbd2952f2295e.webp"
+       "n": "Gaia Gundam (Andrew Waltfeld)",
+       "t": "",
+       "i": "12161890/42a9ee7fc519e302e08cb2c59a9d3986.webp"
+      },
+      {
+       "n": "Pale Rider Cavalry",
+       "t": "",
+       "i": "13282933/8444b346221113e4993d9d80c32bd5c8.webp"
       },
       {
        "n": "Gundam Zirius",
@@ -6116,14 +6241,14 @@
        "i": "12162410/42b612de8cd554d8bbafe3ca7fa3f5a0.webp"
       },
       {
-       "n": "Gaia Gundam (Andrew Waltfeld)",
-       "t": "",
-       "i": "12161890/42a9ee7fc519e302e08cb2c59a9d3986.webp"
-      },
-      {
        "n": "GN Arms Type-E",
        "t": "",
        "i": "11271579/ebcb3c49a0736fd498735ff43ba07868.jpeg"
+      },
+      {
+       "n": "Unicorn Gundam (Destroy Mode)",
+       "t": "SSR",
+       "i": "11817037/afe4902146a3e952e9efbd2952f2295e.webp"
       },
       {
        "n": "Gundam Astaroth Origin",
@@ -6236,6 +6361,11 @@
        "n": "Gundam Burnlapius",
        "t": "",
        "i": "13220690/e9bffd41d5b79a9583ba48b50d3d8283.webp"
+      },
+      {
+       "n": "Destiny Impulse R",
+       "t": "",
+       "i": "13283492/15904d98c385c47b20930bc787826e7e.webp"
       }
      ],
      "B": [
