@@ -12,12 +12,13 @@
     "Some units rate differently in the Master League (PvP), so this list is for PvE."
    ],
    "notes": [
-    "<b>New: Hydra Gundam (UR, Attack)</b> enters at S. It raises its own firepower when it attacks, its move rises to 6 under a tension condition, and its EX weapon has range 4.",
-    "<b>New: Gundam Griepe (UR, Defense)</b> enters at A. It has useful tags such as Tough as Nails, Shippujinrai and Ace Unit, can debuff special and beam weapons, and its attack and mobility rise under a tension condition.",
-    "Both are permanent units, so they will appear in every new pickup gacha.",
-    "Best Attack units: Gundam F91 (Twin V.S.B.R.), God Gundam, Wing Gundam Zero (EW) and V2 Assault Buster Gundam. God Gundam has the strongest firepower, F91 negates one incoming attack and has a wide MAP weapon, Wing Gundam Zero (EW) has a wide MAP weapon usable after moving, and V2 can act up to 4 times.",
-    "Best Defense unit: 00 Raiser (Final Battle). Its unit skill and tension can greatly raise its attack, and pairing it with Setsuna F. Seiei (UR, Defense) adds a revival effect.",
-    "Best Support units: Altron Gundam (EW), Zanspine and Reborns Gundam. Altron has strong firepower, Zanspine gains consecutive Chance Steps, and Reborns can use 3 support attacks and range-6 weapons early on.",
+    "Todesritter and Annerose Rosenheim's Quin Mantha were added to the strongest ranking. Todesritter can only be obtained from the Todesritter & Quin Mantha Gacha, so check the event period.",
+    "<b>New: Todesritter (UR, Attack)</b> enters at SSS. Tags such as Psycommu, Test Type and One-Shot Killer make it easy to use, its unit skill and EX weapon raise critical damage with guaranteed criticals, and it has revival at tension Confident or higher.",
+    "<b>New: Annerose Rosenheim's Quin Mantha (UR, Defense)</b> enters at A. It is easy to use with move 5 and range 5, can cut damage from beam shooting weapons by 50%, and has a MAP weapon that can target two points.",
+    "Combined with Chloe Croce (UR, Attack)'s skill, Todesritter's EX weapon gets 100% critical and unconditional Chance Step (CS), and it also raises critical damage by 40%, so it can deal high firepower. Its revival at tension Confident or higher and its unit skill, which guarantees a critical for one turn and raises attack, are also strong, so it is rated highly.",
+    "Best Attack units: Gundam F91 (Twin V.S.B.R.), God Gundam, Wing Gundam Zero (EW), V2 Assault Buster Gundam and Todesritter. God Gundam has the strongest firepower, F91 negates one incoming attack and has a wide MAP weapon, Wing Gundam Zero (EW) has a wide MAP weapon usable after moving, V2 can act up to 4 times and has strong MAP-weapon clearing power, and Todesritter combines guaranteed-critical firepower, revival and strong unit skills. All five have strengths no other units have.",
+    "Best Defense unit: 00 Raiser (Final Battle). Its unit skill and tension can greatly raise its attack, its EX character ability further raises melee and reaction values, and pairing it with Setsuna F. Seiei (UR, Defense) adds a revival effect. It excels at both attack and defense.",
+    "Best Support units: Altron Gundam (EW), Zanspine and Reborns Gundam. Altron has strong firepower, Zanspine gains consecutive Chance Steps, and Reborns can use 3 support attacks and range-6 weapons early on. Each fills a different role.",
     "Best in Master League Season 18: V2 Assault Buster Gundam, Altron Gundam (EW) and God Gundam, since Unstoppable and Red are boosted this season. For a Red lineup, Char Aznable (UR, Support, CCA-MSV) raises the ATK and DEF of Red units in the same squad by 7%, so a team built around Nightingale (UR, Support) is also recommended."
    ],
    "new": [
@@ -610,9 +611,9 @@
    ],
    "notes": [
     "The top SSS tier is unchanged this update.",
-    "<b>New: Hydra Gundam (SSR, Support)</b>, <b>Gundam Aesculapius (PX Mode) (SSR, Support)</b>, <b>Gundam Burnlapius (PX Mode) (SSR, Attack)</b>, <b>Dark Gundam Jr. (SSR, Support)</b> and <b>Gundam Zirius (SSR, Defense)</b> enter at S, <b>Gundam L.O. Booster (SSR, Defense)</b> and <b>Gundam Griepe (SSR, Attack)</b> at A, and <b>Gundam Burnlapius (SSR, Defense)</b> at B.",
-    "Hydra Gundam and Gundam Aesculapius (PX Mode) are easy to use, and Gundam Burnlapius (PX Mode) is excellent because it can put out high firepower.",
-    "The new units came with the G-UNIT event."
+    "The Missing Link event, Fierce Enemy Assault and Story Challenge added new units. Most are easy to use with move 5 and range 5, and many are excellent.",
+    "<b>New: Pale Rider (Space Type) (SSR, Support)</b>, <b>Pale Rider (Ground Heavy Equipment Type) (SSR, Attack)</b>, <b>Pale Rider Cavalry (SSR, Defense)</b>, <b>Nu Gundam (Double Fin Funnels) (SSR, Support)</b> and <b>Destiny Impulse R (SSR, Defense)</b> enter at S, <b>Vincent Gleissner's Pale Rider (SSR, Support)</b> at A, and <b>Efreet Schneid (SSR, Attack)</b> at B.",
+    "Earlier G-UNIT additions: Hydra Gundam (SSR, Support), Gundam Aesculapius (PX Mode) (SSR, Support) and Gundam Burnlapius (PX Mode) (SSR, Attack) are at S, Gundam L.O. Booster (SSR, Defense) and Gundam Griepe (SSR, Attack) are at A, and Gundam Burnlapius (SSR, Defense) is at B."
    ],
    "new": [
     "Hydra Gundam",
@@ -2504,13 +2505,11 @@
     "Units with wide-area MAP weapons are also strong picks, so check whether a target has one before you develop it."
    ],
    "notes": [
-    "<b>New: Gundam L.O. Booster (SSR, Defense)</b> is easy to use with move 5 and range 5. Its defense rises at 50% HP or less, and it can debuff special weapons and attack.",
-    "<b>New: Gundam Griepe (SSR, Attack)</b> is easy to use with move 5 and range 5. Its range-3 weapons have high POWER, but its attack is on the low side.",
-    "<b>New: Gundam Burnlapius (SSR, Defense)</b> raises its attack and defense when it attacks, and can debuff beam and physical weapons. Its weapon debuffs are a bit hard to use.",
-    "<b>New: Hydra Gundam (SSR, Support)</b> is easy to use with move 5 and range 5. Its attack rises under an HP condition, and it can debuff defense and special weapons. It is the most useful of the new units, so make sure to build it.",
+    "The Missing Link event added two new SSR units. Both have a transformation mechanism and different terrain aptitudes, so switching between them by stage is a good idea.",
+    "<b>New: Pale Rider (Space Type) (SSR, Support)</b> has a transformation mechanism, its firepower rises when tension goes up, and its terrain aptitudes are ground and underwater.",
+    "<b>New: Pale Rider (Ground Heavy Equipment Type) (SSR, Attack)</b> has a transformation mechanism and is easy to use with move 5 and range 5. Its only ◯ aptitude is space.",
     "Prioritize high-firepower Attack units when developing. 00 Raiser (Final Battle) and Unicorn Gundam 03 Phenex (Destroy Mode) are recommended. Their move, range and weapons are excellent, so they are easy to use, and SP or SSP upgrades let them match UR units in firepower. They also perform well in Eternal Road and high-difficulty content such as Generation Tower, so if you have few Attack units, develop the SSS-tier units first.",
-    "Units with wide MAP weapons are also recommended. MAP weapons are useful for hitting several enemies at once, so check whether a unit has one before developing it.",
-    "Ultimate Development has its own short list. Open the Ultimate tab to see it."
+    "Units with wide MAP weapons are also recommended. MAP weapons are useful for hitting several enemies at once, so check whether a unit has one before developing it."
    ],
    "new": [
     "Hydra Gundam",
@@ -3588,13 +3587,13 @@
     "Rarity tags are left off on this list because Game8 doesn't show them here."
    ],
    "notes": [
-    "<b>New: Gundam Aesculapius (PX Mode) (SSR, Support)</b> is easy to use with move 5 and range 5. It can debuff beam and special weapons, and has an advantage against OZ-tag enemies.",
-    "<b>New: Gundam Burnlapius (PX Mode) (SSR, Attack)</b> has high attack, and its attack rises at 50% HP or more. Its tags are useful. It is gacha-exclusive.",
-    "<b>New: Gundam L.O. Booster (SSR, Defense)</b> is easy to use with move 5 and range 5. Its defense rises at 50% HP or less, and it can debuff special weapons and attack.",
-    "<b>New: Gundam Griepe (SSR, Attack)</b> is easy to use with move 5 and range 5. Its range-3 weapons have high POWER, but its attack is on the low side.",
-    "<b>New: Gundam Burnlapius (SSR, Defense)</b> raises its attack and defense when it attacks, and can debuff beam and physical weapons. Its weapon debuffs are a bit hard to use.",
-    "<b>New: Hydra Gundam (SSR, Support)</b> is easy to use with move 5 and range 5. Its attack rises under an HP condition, and it can debuff defense and special weapons.",
-    "The new units came with the G-UNIT event. Hydra Gundam is an easy-to-use debuff support, and Gundam Burnlapius (PX Mode) is a strong close-range attacker with high firepower.",
+    "The Missing Link event, Fierce Enemy Assault and Story Challenge added new units. Be sure to SP-upgrade Nu Gundam (Double Fin Funnels) (SSR, Support), which you can get materials for by progressing the story.",
+    "<b>New: Pale Rider (Ground Heavy Equipment Type) (SSR, Attack)</b> has a transformation mechanism and is easy to use with move 5 and range 5. Its only ◯ aptitude is space.",
+    "<b>New: Pale Rider Cavalry (SSR, Defense)</b> is easy to use with move 5 and range 5. Its defense rises 10% at 50% HP or more, and it has a range-5 weapon that debuffs attack.",
+    "<b>New: Vincent Gleissner's Pale Rider (SSR, Support)</b> has higher firepower when it supports, is easy to use with move 5 and range 5, and has a fan-shaped MAP weapon.",
+    "<b>New: Efreet Schneid (SSR, Attack)</b> gets 20% more attack within 1 square and has a mobile-type MAP weapon, but its distance requirement makes it quite hard to use.",
+    "<b>New: Nu Gundam (Double Fin Funnels) (SSR, Support)</b> has an advantage against Char's Counterattack series enemies, is easy to use with move 5 and range 5, and has a MAP weapon that can target two points.",
+    "<b>New: Destiny Impulse R (SSR, Defense)</b> can apply an attack-down debuff with a first strike, its firepower rises at Super Confident or higher, and its EN cost rises under a tension condition.",
     "For hard Eternal Road stages, focus on Attack units, since they deal the most damage. Defense units also gain survivability from their stat boosts, so the best approach is usually to SP-upgrade the units you can't clear Eternal Road without."
    ],
    "new": [
@@ -4996,10 +4995,14 @@
     "Game8 doesn't label the three tables. Each was matched to a role by the role tags of the units inside it."
    ],
    "notes": [
-    "<b>New: Gundam L.O. Booster (SSR, Defense)</b> is recommended. Its move rises to 6, and it gets an SSP weapon that debuffs attack at range 5.",
-    "<b>New: Gundam Aesculapius (PX Mode) (SSR, Support)</b> is also recommended. Its beam weapon debuff range rises to 6, and it gets an SSP weapon that debuffs special weapons at range 5.",
-    "<b>New: Gundam Burnlapius (PX Mode) (SSR, Attack)</b> is also recommended. Its move rises to 6, and it is a close-range attacker whose SSP weapon has high POWER.",
-    "The other new units also get SSP upgrades. Gundam Griepe (SSR, Attack) and Gundam Burnlapius (SSR, Defense) both have move 6 and high weapon POWER on their SSP weapons, and the defense-debuff weapon on Hydra Gundam (SSR, Support) rises to range 6.",
+    "The Missing Link event and Char's Counterattack Challenge added seven units. Pale Rider (Space Type) and Nu Gundam (Double Fin Funnels) become very easy to use at range 6, making them recommended Support units.",
+    "<b>New: Pale Rider (Space Type) (SSR, Support)</b> gets a ground aptitude of ◯, its defense-debuff weapon's range rises to 6, and it gains a special debuff weapon with SSP.",
+    "<b>New: Pale Rider (Ground Heavy Equipment Type) (SSR, Attack)</b> gets a space aptitude of ◯, and its SSP weapon has POWER over 6000.",
+    "<b>New: Pale Rider Cavalry (SSR, Defense)</b> gets move 6, and its SSP weapon has POWER over 6000.",
+    "<b>New: Vincent Gleissner's Pale Rider (SSR, Support)</b> has its beam debuff weapon's range rise to 6, and its SSP weapon has POWER over 6000.",
+    "<b>New: Efreet Schneid (SSR, Attack)</b> gets move 6 and a space aptitude of ◯.",
+    "<b>New: Nu Gundam (Double Fin Funnels) (SSR, Support)</b> has its special debuff weapon's range rise to 6, but its SSP weapon's POWER is slightly lower.",
+    "<b>New: Destiny Impulse R (SSR, Defense)</b> adds a fan-shaped MAP weapon, its attack-down effect rises by 5%, and its SSP weapon has POWER over 6000.",
     "Low on attack units? Pick the Attack type first. SSP weapons have high accuracy, so Byarlant Custom 02 and Gundam Flauros \"Ryusei-Go\" become much more usable.",
     "Eternal Road also has missions limited to Development or Other units, so these units can be strong alternatives to gacha-exclusive units.",
     "Support units that reach range 6 after SSP upgrading are also good picks. They can debuff without taking counterattacks, so you can spend the SP normally used for Range Boost on firepower or accuracy. No current UR unit has a range-6 weapon apart from character or tension conditions, so if you already have strong attack units, support units are good SSP candidates too."
