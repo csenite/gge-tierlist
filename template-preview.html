@@ -33,7 +33,21 @@ body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;ba
 body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:15px;line-height:1.5;
   padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:0 48px}
 .wrap{max-width:1180px;margin:0 auto;display:flex;flex-direction:column;gap:20px}
-header{padding-block:28px 4px;display:flex;flex-direction:column;gap:8px}
+.layout{display:flex;flex-direction:column;gap:20px}
+.col{display:contents}
+.col>*{order:2}.col>.intro{order:0}.notes{order:1}
+.notes[hidden]{display:none}
+@media (min-width:1000px){
+  .wrap{max-width:1500px}
+  .layout{display:grid;grid-template-columns:minmax(0,1fr) clamp(280px,24vw,360px);align-items:start}
+  .layout.nonotes{grid-template-columns:minmax(0,1fr)}
+  .col{display:flex;flex-direction:column;gap:20px;min-width:0}
+  .notes{position:sticky;top:16px;max-height:calc(100vh - 32px);overflow:auto}
+}
+header{padding-block:28px 4px;display:flex;flex-direction:column;gap:8px;position:relative}
+.stamp{align-self:flex-start;font-family:var(--mono);font-size:12px;color:var(--muted);background:var(--panel);border:1px solid var(--line);border-left:3px solid var(--yellow);padding:6px 10px;border-radius:2px;white-space:nowrap}
+.stamp b{font-family:var(--display);font-size:14px;color:var(--ink);font-weight:600;margin-left:4px}
+@media (min-width:760px){.stamp{position:absolute;top:24px;right:0}header h1,header .sub{padding-right:220px}}
 .stripe{display:flex;gap:4px;height:6px;width:120px}
 .stripe span{flex:1}
 .stripe span:nth-child(1){background:var(--blue)}.stripe span:nth-child(2){background:var(--red)}.stripe span:nth-child(3){background:var(--yellow)}
@@ -52,8 +66,7 @@ button:focus-visible,input:focus-visible{outline:2px solid var(--yellow);outline
 .filt{display:flex;gap:4px;flex-wrap:wrap}
 .filt button{font-family:var(--mono);font-size:12px;padding:7px 10px;border:1px solid var(--line);background:var(--panel);color:var(--muted);cursor:pointer;border-radius:2px}
 .filt button[aria-pressed="true"]{color:var(--ink);border-color:var(--ink)}
-.intro{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:16px}
-@media (max-width:760px){.intro{grid-template-columns:1fr}}
+.intro{display:block}
 .card{background:var(--panel);border:1px solid var(--line);padding:16px 18px;border-radius:2px;min-width:0}
 .card h2{font-family:var(--display);font-size:22px;margin:0 0 6px;text-wrap:balance}
 .card h3{font-family:var(--display);font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:0 0 8px}
@@ -109,9 +122,12 @@ footer a{color:var(--blue)}
 <div class="wrap">
   <header>
     <div class="stripe"><span></span><span></span><span></span></div>
+    <p class="stamp" id="stamp" hidden>Latest update<b></b></p>
     <h1>SD Gundam G Generation Eternal Tier Lists</h1>
     <p class="sub">Every Game8 (Japan) ranking in one place, translated into English with official unit names. Pick a list, search for a unit, or filter by Attack, Support or Defense.</p>
   </header>
+  <div class="layout" id="layout">
+  <div class="col">
   <section class="intro" id="intro"></section>
   <nav id="tabs" role="tablist" aria-label="Tier lists"></nav>
   <div class="tools">
@@ -138,6 +154,9 @@ footer a{color:var(--blue)}
     <p><strong>Translation.</strong> Unit names follow Bandai's official English naming where it exists. A handful of SD Gundam Gaiden and side-story units have no settled English name yet, so those use the closest standard romanization. Game8's explanations are translated by hand and lightly condensed.</p>
     <p><strong>Freshness.</strong> Every tier on every list was read from Game8 on October 26, 2026. Game8 updates these rankings about once a week, so check the linked pages for later changes.</p>
   </footer>
+  </div>
+  <aside class="notes card" id="notes" aria-label="Latest notes" hidden></aside>
+  </div>
 </div>
 
 <script>
@@ -145,6 +164,9 @@ const TIERS={SSS:["SSS","Tier 0","--t0"],SS:["SS","Tier 1","--t1"],S:["S","Tier 
 const ORDER=["SSS","SS","S","A","B","C","D"];
 const DATA=/*DATA*/;
 const LISTS=DATA.lists;
+(()=>{const ds=LISTS.map(l=>l.updated).filter(Boolean).map(u=>({u,t:Date.parse(u)})).filter(x=>!isNaN(x.t));
+  if(!ds.length)return;const top=ds.reduce((a,b)=>b.t>a.t?b:a);const el=document.getElementById("stamp");
+  el.querySelector("b").textContent=top.u;el.hidden=false;})();
 const GROUPNAMES={ATK:"Attack",SUP:"Support",DEF:"Defense"};
 const tabsEl=document.getElementById("tabs"),tiersEl=document.getElementById("tiers"),introEl=document.getElementById("intro"),qEl=document.getElementById("q");
 let cur=LISTS[0].id,filt="all",serF="";
@@ -220,8 +242,11 @@ function render(){
   document.getElementById("ban").hidden=list.id!=="strongest";
   document.getElementById("feawrap").hidden=list.id==="strongest";
   tabsEl.innerHTML=LISTS.map(l=>`<button role="tab" id="tab-${l.id}" aria-selected="${l.id===cur}" data-id="${l.id}">${l.tab}</button>`).join("");
-  introEl.innerHTML=`<div class="card"><h2>${list.title}</h2>${list.about.map(p=>`<p>${p}</p>`).join("")}<p class="src">Source: <a href="${list.url}" target="_blank" rel="noopener">Game8 · ${list.url.replace("https://","")}</a> · updated ${list.updated}</p></div>
-  ${list.notes.length?`<div class="card"><h3>Latest notes</h3><ul>${list.notes.map(n=>`<li>${n}</li>`).join("")}</ul></div>`:""}`;
+  introEl.innerHTML=`<div class="card">${list.id==="strongest"?"":`<h2>${list.title}</h2>`}${list.about.map(p=>`<p>${p}</p>`).join("")}<p class="src">Source: <a href="${list.url}" target="_blank" rel="noopener">Game8 · ${list.url.replace("https://","")}</a> · updated ${list.updated}</p></div>`;
+  const notesEl=document.getElementById("notes");
+  notesEl.hidden=!list.notes.length;
+  document.getElementById("layout").classList.toggle("nonotes",!list.notes.length);
+  notesEl.innerHTML=list.notes.length?`<h3>Latest notes</h3><ul>${list.notes.map(n=>`<li>${n}</li>`).join("")}</ul>`:"";
   let html="",total=0;
   if(list.rows&&openSer!=null&&list.rows[openSer]){
     const s=list.rows[openSer];
