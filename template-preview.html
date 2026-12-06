@@ -36,7 +36,7 @@ body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:15p
 .layout{display:flex;flex-direction:column;gap:20px}
 .col{display:contents}
 .col>*{order:2}.col>.intro{order:0}.notes{order:1}
-.notes[hidden]{display:none}
+.notes[hidden],.intro[hidden]{display:none}
 @media (min-width:1000px){
   .wrap{max-width:1500px}
   .layout{display:grid;grid-template-columns:minmax(0,1fr) clamp(280px,24vw,360px);align-items:start}
@@ -242,7 +242,8 @@ function render(){
   document.getElementById("ban").hidden=list.id!=="strongest";
   document.getElementById("feawrap").hidden=list.id==="strongest";
   tabsEl.innerHTML=LISTS.map(l=>`<button role="tab" id="tab-${l.id}" aria-selected="${l.id===cur}" data-id="${l.id}">${l.tab}</button>`).join("");
-  introEl.innerHTML=`<div class="card">${list.id==="strongest"?"":`<h2>${list.title}</h2>`}${list.about.map(p=>`<p>${p}</p>`).join("")}<p class="src">Source: <a href="${list.url}" target="_blank" rel="noopener">Game8 · ${list.url.replace("https://","")}</a> · updated ${list.updated}</p></div>`;
+  introEl.hidden=list.id==="strongest";
+  introEl.innerHTML=list.id==="strongest"?"":`<div class="card"><h2>${list.title}</h2>${list.about.map(p=>`<p>${p}</p>`).join("")}<p class="src">Source: <a href="${list.url}" target="_blank" rel="noopener">Game8 · ${list.url.replace("https://","")}</a> · updated ${list.updated}</p></div>`;
   const notesEl=document.getElementById("notes");
   notesEl.hidden=!list.notes.length;
   document.getElementById("layout").classList.toggle("nonotes",!list.notes.length);
