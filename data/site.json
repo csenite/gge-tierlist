@@ -617,7 +617,7 @@
    "tab": "SSR dev & events",
    "title": "Strongest SSR units (development & events)",
    "url": "https://game8.jp/ggene-eternal/685124",
-   "updated": "Dec 1, 2026",
+   "updated": "Dec 8, 2026",
    "about": [
     "Game8's ranking of SSR-rarity units. Useful for picking which SSRs to build before you have many EX or UR units.",
     "Game8 splits this ranking in two. This tab covers units you get from Development or events. Gacha SSRs are on the SSR gacha tab.",
@@ -630,10 +630,9 @@
     "Earlier additions: Pale Rider (Space Type) (SSR, Support), Pale Rider (Ground Heavy Equipment Type) (SSR, Attack), Pale Rider Cavalry (SSR, Defense), Nu Gundam (Double Fin Funnels) (SSR, Support) and Destiny Impulse R (SSR, Defense) are at S, Vincent Gleissner's Pale Rider (SSR, Support) is at A, and Efreet Schneid (SSR, Attack) is at B."
    ],
    "new": [
-    "Pale Rider (Space Type)",
-    "Pale Rider (Ground Heavy Equipment Type)",
-    "Nu Gundam (Double Fin Funnels)",
-    "Destiny Impulse R"
+    "Todesritter",
+    "Annerose Rosenheim's Quin Mantha",
+    "Travis Kirkland's ZII"
    ],
    "tiers": {
     "SSS": [
@@ -1165,6 +1164,16 @@
       "n": "Destiny Impulse R",
       "t": "",
       "i": "13283492/15904d98c385c47b20930bc787826e7e.webp"
+     },
+     {
+      "n": "Todesritter",
+      "t": "",
+      "i": "13326913/7e279291f9473fa7b60001137533379c.webp"
+     },
+     {
+      "n": "Annerose Rosenheim's Quin Mantha",
+      "t": "",
+      "i": "13326910/1cbf9e758edec8e541b5737cb0e9b6a6.webp"
      }
     ],
     "A": [
@@ -1562,6 +1571,11 @@
       "n": "Gundam Griepe",
       "t": "",
       "i": "13220668/1f09db7239d7719b62043ddbb5b18ef9.webp"
+     },
+     {
+      "n": "Travis Kirkland's ZII",
+      "t": "",
+      "i": "13326911/ed7d4a79ed6a20b5f88b926e7b44ac78.webp"
      }
     ],
     "B": [
@@ -2548,7 +2562,7 @@
    "tab": "Development",
    "title": "Best units to develop",
    "url": "https://game8.jp/ggene-eternal/684941",
-   "updated": "Dec 1, 2026",
+   "updated": "Dec 8, 2026",
    "about": [
     "Priority list for regular and event Development (turning units you own into new ones through the development tree).",
     "Develop high-firepower Attack units first, such as 00 Raiser (Final Battle) and Phenex (Destroy Mode). If you are short on damage dealers, work through Tier 0 first.",
@@ -2563,9 +2577,9 @@
     "Units with wide MAP weapons are also recommended. MAP weapons are useful for hitting several enemies at once, so check whether a unit has one before developing it."
    ],
    "new": [
-    "Pale Rider (Space Type)",
-    "Pale Rider (Ground Heavy Equipment Type)",
-    "Destiny Impulse R"
+    "Todesritter",
+    "Annerose Rosenheim's Quin Mantha",
+    "Travis Kirkland's ZII"
    ],
    "tiers": {
     "SSS": [
@@ -2774,14 +2788,9 @@
     ],
     "S": [
      {
-      "n": "Swordsman Zeta Gundam",
-      "t": "SD SSR DEF",
-      "i": "12892208/292c24f5dc2c62bb7fc59405728fdc86.webp"
-     },
-     {
-      "n": "Hyperion Gundam",
-      "t": "SSR ATK",
-      "i": "12306093/8dae1da1af7fc393bf253e056c3f4adf.webp"
+      "n": "V2 Buster Gundam",
+      "t": "SSR SUP",
+      "i": "13047146/5c44a683334b6749e6ae5bca82a87d03.webp"
      },
      {
       "n": "Gundam AGE-1 Unit 2 Assault Jacket",
@@ -2834,9 +2843,9 @@
       "i": "12707455/470f4aeadc220774854b5dbe245ad495.webp"
      },
      {
-      "n": "Gundam Virsago Chest Break",
-      "t": "SSR ATK",
-      "i": "12254693/257c2b4d0a12ede2e80be5905324f903.webp"
+      "n": "Swordsman Zeta Gundam",
+      "t": "SD SSR DEF",
+      "i": "12892208/292c24f5dc2c62bb7fc59405728fdc86.webp"
      },
      {
       "n": "Gundam Astraea Type-F2",
@@ -2844,9 +2853,9 @@
       "i": "13011297/db3097df9ba96baed4a0eb3f1034a679.webp"
      },
      {
-      "n": "V2 Buster Gundam",
-      "t": "SSR SUP",
-      "i": "13047146/5c44a683334b6749e6ae5bca82a87d03.webp"
+      "n": "Hyperion Gundam",
+      "t": "SSR ATK",
+      "i": "12306093/8dae1da1af7fc393bf253e056c3f4adf.webp"
      },
      {
       "n": "Rig Contio",
@@ -2894,9 +2903,19 @@
       "i": "13283492/15904d98c385c47b20930bc787826e7e.webp"
      },
      {
-      "n": "Grand Master Gundam",
+      "n": "Todesritter",
+      "t": "",
+      "i": "13326913/7e279291f9473fa7b60001137533379c.webp"
+     },
+     {
+      "n": "Annerose Rosenheim's Quin Mantha",
+      "t": "",
+      "i": "13326910/1cbf9e758edec8e541b5737cb0e9b6a6.webp"
+     },
+     {
+      "n": "Kshatriya Repaired",
       "t": "SUP",
-      "i": "11817043/3deb8045a74917e436e6bacbe201b014.webp"
+      "i": "11817034/f7db280645af7d810968c39b31ce0052.webp"
      },
      {
       "n": "Zeta Gundam",
@@ -2954,14 +2973,14 @@
       "i": "11817042/a8a92b49aa276ce54ea53a105c9b246b.webp"
      },
      {
+      "n": "Grand Master Gundam",
+      "t": "SUP",
+      "i": "11817043/3deb8045a74917e436e6bacbe201b014.webp"
+     },
+     {
       "n": "Master Gundam",
       "t": "ATK",
       "i": "11273590/d8e3ea03da0fb259f8f3598f73f08b2e.png"
-     },
-     {
-      "n": "Kshatriya Repaired",
-      "t": "SUP",
-      "i": "11817034/f7db280645af7d810968c39b31ce0052.webp"
      },
      {
       "n": "Gundam Barbatos Lupus",
@@ -3012,6 +3031,11 @@
       "n": "Gundam Leopard Destroy",
       "t": "SSR ATK",
       "i": "12254691/b73d16bae351903e809b7d29310b143a.webp"
+     },
+     {
+      "n": "Gundam Virsago Chest Break",
+      "t": "SSR ATK",
+      "i": "12254693/257c2b4d0a12ede2e80be5905324f903.webp"
      }
     ],
     "A": [
@@ -3169,6 +3193,11 @@
       "n": "Gundam Griepe",
       "t": "",
       "i": "13220668/1f09db7239d7719b62043ddbb5b18ef9.webp"
+     },
+     {
+      "n": "Travis Kirkland's ZII",
+      "t": "",
+      "i": "13326911/ed7d4a79ed6a20b5f88b926e7b44ac78.webp"
      },
      {
       "n": "Sazabi",
@@ -3646,7 +3675,7 @@
    "tab": "SP upgrade",
    "title": "Best units to SP upgrade",
    "url": "https://game8.jp/ggene-eternal/684033",
-   "updated": "Dec 1, 2026",
+   "updated": "Dec 8, 2026",
    "about": [
     "Which units to SP-upgrade first. Game8 ranks Attack, Support and Defense units in separate tables; here they share one tier list, Attack first in each tier. Use the type filter to see one role.",
     "Rarity tags are left off on this list because Game8 doesn't show them here."
@@ -3659,12 +3688,9 @@
     "For hard Eternal Road stages, focus on Attack units, since they deal the most damage. Defense units also gain survivability from their stat boosts, so the best approach is usually to SP-upgrade the units you can't clear Eternal Road without."
    ],
    "new": [
-    "Pale Rider (Ground Heavy Equipment Type)",
-    "Nu Gundam (Double Fin Funnels)",
-    "Vincent Gleissner's Pale Rider",
-    "Pale Rider (Space Type)",
-    "Pale Rider Cavalry",
-    "Destiny Impulse R"
+    "Travis Kirkland's ZII",
+    "Annerose Rosenheim's Quin Mantha",
+    "Todesritter"
    ],
    "groups": {
     "ATK": {
@@ -4140,6 +4166,11 @@
        "i": "12445514/89cc6b2384725d92eb33395f28ebf73a.webp"
       },
       {
+       "n": "Travis Kirkland's ZII",
+       "t": "",
+       "i": "13326911/ed7d4a79ed6a20b5f88b926e7b44ac78.webp"
+      },
+      {
        "n": "Gundam Griepe",
        "t": "",
        "i": "13220668/1f09db7239d7719b62043ddbb5b18ef9.webp"
@@ -4338,9 +4369,14 @@
      ],
      "S": [
       {
-       "n": "Hyaku Shiki",
+       "n": "Messer Type-F Naked (Commander)",
        "t": "",
-       "i": "12041710/07f7315788d29e14fc1f3bdd2c1d263d.webp"
+       "i": "12041903/e531e1115a6e45cf3ce9e0906912ae23.webp"
+      },
+      {
+       "n": "Annerose Rosenheim's Quin Mantha",
+       "t": "",
+       "i": "13326910/1cbf9e758edec8e541b5737cb0e9b6a6.webp"
       },
       {
        "n": "Hydra Gundam",
@@ -4383,14 +4419,14 @@
        "i": "12254683/9dd0964ad0c0f82bc8f8f6309f9c61cb.webp"
       },
       {
-       "n": "Messer Type-F Naked (Commander)",
-       "t": "",
-       "i": "12041903/e531e1115a6e45cf3ce9e0906912ae23.webp"
-      },
-      {
        "n": "Zeta Gundam",
        "t": "",
        "i": "11272516/cb2d244809553752b274962b8d83b9f6.png"
+      },
+      {
+       "n": "Hyaku Shiki",
+       "t": "",
+       "i": "12041710/07f7315788d29e14fc1f3bdd2c1d263d.webp"
       },
       {
        "n": "Full Armor Gundam Mk-III",
@@ -4829,69 +4865,19 @@
      ],
      "A": [
       {
-       "n": "1.5 Gundam",
-       "t": "",
-       "i": "11264887/7c4273adf54de16910796b43b1f6e468.jpeg"
-      },
-      {
-       "n": "Windam (Neo Lorrnoke)",
-       "t": "",
-       "i": "11519628/214804a861ebda8bb05da12b69517b81.jpeg"
-      },
-      {
-       "n": "Gundam Maxter (Super Mode)",
-       "t": "",
-       "i": "11816442/b773a32955aa2f332ec27cd846d7b597.webp"
-      },
-      {
-       "n": "Neue Ziel",
-       "t": "",
-       "i": "11847489/788bd9bdd287eb24d9bd308f8544f06a.webp"
-      },
-      {
-       "n": "Neue Ziel II",
-       "t": "",
-       "i": "11847295/b71559b71812645dcb39f14ae5383ddc.webp"
-      },
-      {
-       "n": "Reginlaze Julia (Ground Combat)",
-       "t": "",
-       "i": "11933529/235252c96c04bf0327d90fa89e8890d1.webp"
-      },
-      {
-       "n": "Tieren All-Region Type",
-       "t": "",
-       "i": "12445521/ea0f9dbacac0abd3f59c6b5c561ae6f1.webp"
-      },
-      {
        "n": "Full Armor 0 Gundam",
        "t": "",
        "i": "12444067/50ac83c452b296d822ce70248cc6773b.webp"
       },
       {
-       "n": "Tallgeese III",
+       "n": "Todesritter",
        "t": "",
-       "i": "12444386/3bd4b49ffe067bcb049f8a5c99857da5.webp"
+       "i": "13326913/7e279291f9473fa7b60001137533379c.webp"
       },
       {
-       "n": "Knight Gundam (Centaur Form)",
-       "t": "SD",
-       "i": "12848015/67d50ec4fec353fc737047aa45b8d1f4.webp"
-      },
-      {
-       "n": "Geodante",
-       "t": "SD",
-       "i": "12892180/1cd4bdbb8381d4bf478179f80a451f5b.webp"
-      },
-      {
-       "n": "Victory Gundam Hexa",
+       "n": "Gundam L.O. Booster",
        "t": "",
-       "i": "13044870/942ea3b0cb504f513741434288d8e62b.webp"
-      },
-      {
-       "n": "V2 Assault Gundam",
-       "t": "",
-       "i": "13047150/b4afcbd81e829f0213b42bffa85d16b3.webp"
+       "i": "13220674/886e8426ca571f83da9483893f6a23fd.webp"
       },
       {
        "n": "Doggorla",
@@ -4899,9 +4885,64 @@
        "i": "13046429/25e8fcadc4d7c84c26cfd823dc28f717.webp"
       },
       {
-       "n": "Gundam L.O. Booster",
+       "n": "V2 Assault Gundam",
        "t": "",
-       "i": "13220674/886e8426ca571f83da9483893f6a23fd.webp"
+       "i": "13047150/b4afcbd81e829f0213b42bffa85d16b3.webp"
+      },
+      {
+       "n": "Victory Gundam Hexa",
+       "t": "",
+       "i": "13044870/942ea3b0cb504f513741434288d8e62b.webp"
+      },
+      {
+       "n": "Geodante",
+       "t": "SD",
+       "i": "12892180/1cd4bdbb8381d4bf478179f80a451f5b.webp"
+      },
+      {
+       "n": "Knight Gundam (Centaur Form)",
+       "t": "SD",
+       "i": "12848015/67d50ec4fec353fc737047aa45b8d1f4.webp"
+      },
+      {
+       "n": "Tallgeese III",
+       "t": "",
+       "i": "12444386/3bd4b49ffe067bcb049f8a5c99857da5.webp"
+      },
+      {
+       "n": "1.5 Gundam",
+       "t": "",
+       "i": "11264887/7c4273adf54de16910796b43b1f6e468.jpeg"
+      },
+      {
+       "n": "Tieren All-Region Type",
+       "t": "",
+       "i": "12445521/ea0f9dbacac0abd3f59c6b5c561ae6f1.webp"
+      },
+      {
+       "n": "Reginlaze Julia (Ground Combat)",
+       "t": "",
+       "i": "11933529/235252c96c04bf0327d90fa89e8890d1.webp"
+      },
+      {
+       "n": "Neue Ziel II",
+       "t": "",
+       "i": "11847295/b71559b71812645dcb39f14ae5383ddc.webp"
+      },
+      {
+       "n": "Neue Ziel",
+       "t": "",
+       "i": "11847489/788bd9bdd287eb24d9bd308f8544f06a.webp"
+      },
+      {
+       "n": "Gundam Maxter (Super Mode)",
+       "t": "",
+       "i": "11816442/b773a32955aa2f332ec27cd846d7b597.webp"
+      },
+      {
+       "n": "Windam (Neo Lorrnoke)",
+       "t": "",
+       "i": "11519628/214804a861ebda8bb05da12b69517b81.jpeg"
       },
       {
        "n": "Forbidden Gundam",
@@ -5081,7 +5122,7 @@
    "tab": "SSP upgrade",
    "title": "Best units to SSP upgrade",
    "url": "https://game8.jp/ggene-eternal/750190",
-   "updated": "Dec 1, 2026",
+   "updated": "Dec 8, 2026",
    "about": [
     "Which units to SSP-upgrade first. Game8 ranks Attack, Support and Defense units in separate tables; here they share one tier list, Attack first in each tier. Use the type filter to see one role.",
     "Game8 doesn't label the three tables. Each was matched to a role by the role tags of the units inside it."
@@ -5096,13 +5137,9 @@
     "Support units that reach range 6 after SSP upgrading are also good picks. They can debuff without taking counterattacks, so you can spend the SP normally used for Range Boost on firepower or accuracy. No current UR unit has a range-6 weapon apart from character or tension conditions, so if you already have strong attack units, support units are good SSP candidates too."
    ],
    "new": [
-    "Pale Rider (Ground Heavy Equipment Type)",
-    "Efreet Schneid",
-    "Pale Rider (Space Type)",
-    "Nu Gundam (Double Fin Funnels)",
-    "Vincent Gleissner's Pale Rider",
-    "Pale Rider Cavalry",
-    "Destiny Impulse R"
+    "Travis Kirkland's ZII",
+    "Annerose Rosenheim's Quin Mantha",
+    "Todesritter"
    ],
    "groups": {
     "ATK": {
@@ -5543,6 +5580,11 @@
        "i": "12353395/2e823b986e0a9074aec9ccfcd630e3b4.webp"
       },
       {
+       "n": "Travis Kirkland's ZII",
+       "t": "",
+       "i": "13326911/ed7d4a79ed6a20b5f88b926e7b44ac78.webp"
+      },
+      {
        "n": "Zoloat (League Militaire)",
        "t": "SSR ATK",
        "i": "13046683/7240df6e8675f0f98017db2512f88c8a.webp"
@@ -5752,6 +5794,11 @@
        "n": "Nu Gundam (Double Fin Funnels)",
        "t": "",
        "i": "13283482/b4afa115bf0c3bab5cc142960cd906dd.webp"
+      },
+      {
+       "n": "Annerose Rosenheim's Quin Mantha",
+       "t": "",
+       "i": "13326910/1cbf9e758edec8e541b5737cb0e9b6a6.webp"
       }
      ],
      "S": [
@@ -6282,74 +6329,19 @@
      ],
      "A": [
       {
-       "n": "Gundam Mk-III",
-       "t": "",
-       "i": "11264859/d46ee915c2c1445039f9fdb0cd2d533f.jpeg"
-      },
-      {
-       "n": "Quin Mantha",
-       "t": "",
-       "i": "11272474/c84a7e9539f071879b2b6421a5608165.png"
-      },
-      {
-       "n": "Hi-ν Gundam",
-       "t": "SSR",
-       "i": "11511357/7c3b7381dd9e5a0b00460c1ef5bb7760.png"
-      },
-      {
-       "n": "Full Armor Unicorn Gundam (Destroy Mode)",
-       "t": "",
-       "i": "11817041/e96ebf0345fe314a105725af11f2c9bb.webp"
-      },
-      {
-       "n": "Blue Destiny Unit 3 [EXAM]",
-       "t": "SSR",
-       "i": "11974951/f84769543c2d2ce6e9466dfc275992e4.webp"
-      },
-      {
-       "n": "Gundam Ashtaron Hermit Crab",
-       "t": "SSR DEF",
-       "i": "12254694/19a5b6a32bf1559da6026e9f3fd32a62.webp"
-      },
-      {
-       "n": "Farsia",
-       "t": "SSR DEF",
-       "i": "12352735/1c423c2ec9b047cda07d92b1a4c948b5.webp"
-      },
-      {
-       "n": "Gundam AGE-1 Unit 2 Assault Jacket",
-       "t": "SSR DEF",
-       "i": "12353392/39ec3d8adbf363a190687a679b8df5cb.webp"
-      },
-      {
        "n": "Gundam AGE-2 Normal",
        "t": "SSR DEF",
        "i": "12353389/07dc36f4109158b27130c487dc007df4.webp"
       },
       {
-       "n": "Full Armor 0 Gundam",
-       "t": "SSR DEF",
-       "i": "12444067/50ac83c452b296d822ce70248cc6773b.webp"
+       "n": "Todesritter",
+       "t": "",
+       "i": "13326913/7e279291f9473fa7b60001137533379c.webp"
       },
       {
-       "n": "II Neo Zeong",
-       "t": "SSR DEF",
-       "i": "12530675/fcfdc353c7acd92f19fbcf3f9fdd1e22.webp"
-      },
-      {
-       "n": "Berga Giros (Enhanced Armament)",
-       "t": "SSR DEF",
-       "i": "12707458/88158105be98f30421eb6d662a92963e.webp"
-      },
-      {
-       "n": "Geodante",
-       "t": "SD SSR DEF",
-       "i": "12892180/1cd4bdbb8381d4bf478179f80a451f5b.webp"
-      },
-      {
-       "n": "GN-X III (Federation Type)",
-       "t": "SSR DEF",
-       "i": "13010817/8ee574698eb7fa9cc442468a18f95476.webp"
+       "n": "Destiny Impulse R",
+       "t": "",
+       "i": "13283492/15904d98c385c47b20930bc787826e7e.webp"
       },
       {
        "n": "Gundam Burnlapius",
@@ -6357,9 +6349,69 @@
        "i": "13220690/e9bffd41d5b79a9583ba48b50d3d8283.webp"
       },
       {
-       "n": "Destiny Impulse R",
+       "n": "GN-X III (Federation Type)",
+       "t": "SSR DEF",
+       "i": "13010817/8ee574698eb7fa9cc442468a18f95476.webp"
+      },
+      {
+       "n": "Geodante",
+       "t": "SD SSR DEF",
+       "i": "12892180/1cd4bdbb8381d4bf478179f80a451f5b.webp"
+      },
+      {
+       "n": "Berga Giros (Enhanced Armament)",
+       "t": "SSR DEF",
+       "i": "12707458/88158105be98f30421eb6d662a92963e.webp"
+      },
+      {
+       "n": "II Neo Zeong",
+       "t": "SSR DEF",
+       "i": "12530675/fcfdc353c7acd92f19fbcf3f9fdd1e22.webp"
+      },
+      {
+       "n": "Full Armor 0 Gundam",
+       "t": "SSR DEF",
+       "i": "12444067/50ac83c452b296d822ce70248cc6773b.webp"
+      },
+      {
+       "n": "Gundam Mk-III",
        "t": "",
-       "i": "13283492/15904d98c385c47b20930bc787826e7e.webp"
+       "i": "11264859/d46ee915c2c1445039f9fdb0cd2d533f.jpeg"
+      },
+      {
+       "n": "Gundam AGE-1 Unit 2 Assault Jacket",
+       "t": "SSR DEF",
+       "i": "12353392/39ec3d8adbf363a190687a679b8df5cb.webp"
+      },
+      {
+       "n": "Farsia",
+       "t": "SSR DEF",
+       "i": "12352735/1c423c2ec9b047cda07d92b1a4c948b5.webp"
+      },
+      {
+       "n": "Gundam Ashtaron Hermit Crab",
+       "t": "SSR DEF",
+       "i": "12254694/19a5b6a32bf1559da6026e9f3fd32a62.webp"
+      },
+      {
+       "n": "Blue Destiny Unit 3 [EXAM]",
+       "t": "SSR",
+       "i": "11974951/f84769543c2d2ce6e9466dfc275992e4.webp"
+      },
+      {
+       "n": "Full Armor Unicorn Gundam (Destroy Mode)",
+       "t": "",
+       "i": "11817041/e96ebf0345fe314a105725af11f2c9bb.webp"
+      },
+      {
+       "n": "Hi-ν Gundam",
+       "t": "SSR",
+       "i": "11511357/7c3b7381dd9e5a0b00460c1ef5bb7760.png"
+      },
+      {
+       "n": "Quin Mantha",
+       "t": "",
+       "i": "11272474/c84a7e9539f071879b2b6421a5608165.png"
       }
      ],
      "B": [
