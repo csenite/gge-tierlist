@@ -1,0 +1,7 @@
+count 1370 maxid 1850005400
+1029000750 トーリスリッター(EX) | Todesritter (EX) 5 1
+1029002350 クィン・マンサ(アンネローゼ・ローゼンハイン機)(EX) | Annerose Rosenheim's Quin Mantha (EX) 5 2
+1100000210 オーヴェロン(アーマー形態) | Over.on (Armor Form) 4 1
+1330005200 レジェンドガンダム | Legend Gundam 4 1
+1080002600 バウンド・ドック | Baund Doc 3 1
+1083000100 ZⅡ | ZII 2 3
