@@ -12,10 +12,10 @@
     "Some units rate differently in the Master League (PvP), so this list is for PvE."
    ],
    "notes": [
-    "Todesritter and Annerose Rosenheim's Quin Mantha were added to the strongest ranking. Todesritter can only be obtained from the Todesritter & Quin Mantha Gacha, so check the event period.",
-    "<b>New: Todesritter (UR, Attack)</b> enters at SSS. Tags such as Psycommu, Test Type and One-Shot Killer make it easy to use, its unit skill and EX weapon raise critical damage with guaranteed criticals, and it has revival at tension Confident or higher.",
-    "<b>New: Annerose Rosenheim's Quin Mantha (UR, Defense)</b> enters at A. It is easy to use with move 5 and range 5, can cut damage from beam shooting weapons by 50%, and has a MAP weapon that can target two points.",
-    "Combined with Chloe Croce (UR, Attack)'s skill, Todesritter's EX weapon gets 100% critical and unconditional Chance Step (CS), and it also raises critical damage by 40%, so it can deal high firepower. Its revival at tension Confident or higher and its unit skill, which guarantees a critical for one turn and raises attack, are also strong, so it is rated highly.",
+    "Legend Gundam and Over.on were added to the strongest ranking. Both are standard units, so they appear in every new pickup gacha.",
+    "The top SSS tier is unchanged this update.",
+    "<b>New: Legend Gundam (UR, Attack)</b> has an EX weapon that deals splash damage to enemies one square away, an easy-to-use MAP weapon, and a special weapon with increased range when Rey Za Burrel pilots it.",
+    "<b>New: Over.on (UR, Support)</b> enters at SS. It has easy-to-use tags such as Test Type, Psycommu and Shippujinrai, its beam weapon range rises by 1 under a tension condition, and it has an advantage against Psycommu enemies.",
     "Best Attack units: Gundam F91 (Twin V.S.B.R.), God Gundam, Wing Gundam Zero (EW), V2 Assault Buster Gundam and Todesritter. God Gundam has the strongest firepower, F91 negates one incoming attack and has a wide MAP weapon, Wing Gundam Zero (EW) has a wide MAP weapon usable after moving, V2 can act up to 4 times and has strong MAP-weapon clearing power, and Todesritter combines guaranteed-critical firepower, revival and strong unit skills. All five have strengths no other units have.",
     "Best Defense unit: 00 Raiser (Final Battle). Its unit skill and tension can greatly raise its attack, its EX character ability further raises melee and reaction values, and pairing it with Setsuna F. Seiei (UR, Defense) adds a revival effect. It excels at both attack and defense.",
     "Best Support units: Altron Gundam (EW), Zanspine and Reborns Gundam. Altron has strong firepower, Zanspine gains consecutive Chance Steps, and Reborns can use 3 support attacks and range-6 weapons early on. Each fills a different role.",
@@ -625,9 +625,8 @@
    ],
    "notes": [
     "The top SSS tier is unchanged this update.",
-    "The second half of the Missing Link event added three units. They are easy to use with move 5 and range 5, and many are excellent.",
-    "<b>New: Todesritter (SSR, Defense)</b> and <b>Annerose Rosenheim's Quin Mantha (SSR, Support)</b> enter at S, and <b>Travis Kirkland's ZII (SSR, Attack)</b> at A.",
-    "Earlier additions: Pale Rider (Space Type) (SSR, Support), Pale Rider (Ground Heavy Equipment Type) (SSR, Attack), Pale Rider Cavalry (SSR, Defense), Nu Gundam (Double Fin Funnels) (SSR, Support) and Destiny Impulse R (SSR, Defense) are at S, Vincent Gleissner's Pale Rider (SSR, Support) is at A, and Efreet Schneid (SSR, Attack) is at B."
+    "<b>New: Baund Doc (SSR, Defense)</b> enters at S. It is easy to use with move 5 and range 5, and its attack and defense rise when it fights. It was added for Large-Scale Assault Event Vol. 3.",
+    "Earlier additions: Todesritter (SSR, Defense), Annerose Rosenheim's Quin Mantha (SSR, Support), Pale Rider (Space Type) (SSR, Support), Pale Rider (Ground Heavy Equipment Type) (SSR, Attack), Pale Rider Cavalry (SSR, Defense), Nu Gundam (Double Fin Funnels) (SSR, Support) and Destiny Impulse R (SSR, Defense) are at S, Travis Kirkland's ZII (SSR, Attack) and Vincent Gleissner's Pale Rider (SSR, Support) are at A, and Efreet Schneid (SSR, Attack) is at B."
    ],
    "new": [
     "Todesritter",
@@ -3681,10 +3680,8 @@
     "Rarity tags are left off on this list because Game8 doesn't show them here."
    ],
    "notes": [
-    "The second half of the Missing Link event added three new SSR units. Since SP upgrade materials are available, SP-upgrading the Pale Rider from the previous event or Annerose Rosenheim's Quin Mantha is recommended.",
-    "<b>New: Todesritter (SSR, Defense)</b>: It has an easy-to-use tag, its own attack and defense rise in battle, and its attack-down weapon has range 2, so it is a little hard to use.",
-    "<b>New: Travis Kirkland's ZII (SSR, Attack)</b>: It is easy to use with move 5 and range 5, has a fan-shaped MAP weapon, and its attack and weapon POWER are on the low side.",
-    "<b>New: Annerose Rosenheim's Quin Mantha (SSR, Support)</b>: It is easy to use with move 5 and range 5, can apply debuffs with its special weapon and beam weapons, and can reduce beam shooting damage by 40%.",
+    "<b>New: Baund Doc (SSR, Defense)</b>: It is easy to use with move 5 and range 5, has an attack-down debuff weapon at range 5, and its attack and defense rise when it attacks. It is obtained by SP upgrade as the Large-Scale Assault Event Vol. 3 progresses and completes, so be sure to progress the event.",
+    "Todesritter, Travis Kirkland's ZII and Annerose Rosenheim's Quin Mantha were added earlier in the Missing Link event.",
     "For hard Eternal Road stages, focus on Attack units, since they deal the most damage. Defense units also gain survivability from their stat boosts, so the best approach is usually to SP-upgrade the units you can't clear Eternal Road without."
    ],
    "new": [
@@ -5128,10 +5125,8 @@
     "Game8 doesn't label the three tables. Each was matched to a role by the role tags of the units inside it."
    ],
    "notes": [
-    "The second half of the Missing Link event added three new SSR units. Annerose Rosenheim's Quin Mantha's special weapon debuff rises to range 6 and an SSP weapon with a range-5 beam weapon debuff is added, so SSP-upgrading it is recommended.",
-    "<b>New: Todesritter (SSR, Defense)</b>: Its move rises to 6, and an SSP weapon that reduces attack at range 3 is added.",
-    "<b>New: Travis Kirkland's ZII (SSR, Attack)</b>: Its MAP weapon ammo count rises, its move after transforming rises to 6, and its SSP weapon POWER is on the low side.",
-    "<b>New: Annerose Rosenheim's Quin Mantha (SSR, Support)</b>: Its special weapon debuff rises to range 6, and an SSP weapon with a beam weapon debuff is added.",
+    "<b>New: Baund Doc (SSR, Defense)</b>: Its move rises to 6, and an SSP weapon with a beam weapon debuff is added. It is easier to use as a tank, but it is not essential.",
+    "Todesritter, Travis Kirkland's ZII and Annerose Rosenheim's Quin Mantha were added earlier in the Missing Link event.",
     "Low on attack units? Pick the Attack type first. SSP weapons have high accuracy, so Byarlant Custom 02 and Gundam Flauros \"Ryusei-Go\" become much more usable.",
     "Eternal Road also has missions limited to Development or Other units, so these units can be strong alternatives to gacha-exclusive units.",
     "Support units that reach range 6 after SSP upgrading are also good picks. They can debuff without taking counterattacks, so you can spend the SP normally used for Range Boost on firepower or accuracy. No current UR unit has a range-6 weapon apart from character or tension conditions, so if you already have strong attack units, support units are good SSP candidates too."
