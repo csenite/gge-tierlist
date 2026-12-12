@@ -5,7 +5,7 @@
    "tab": "UR",
    "title": "Strongest UR units (high difficulty)",
    "url": "https://game8.jp/ggene-eternal/682964",
-   "updated": "Dec 1, 2026",
+   "updated": "Dec 12, 2026",
    "about": [
     "This is Game8's main tier table for UR units (including their EX forms) in high-difficulty content. It has 91 units. Tiers run from SSS (Tier 0) down to D (Tier 6). Higher-tier units have better firepower or survivability and can be used in more quests.",
     "Each role is judged on its own terms. Attack units are rated on single-hit damage. Support units are rated on how many range-5 debuff weapons they carry and on their abilities. Defense units are rated on shields, damage reduction and similar defensive tools.",
@@ -22,8 +22,8 @@
     "Best in Master League Season 18: V2 Assault Buster Gundam, Altron Gundam (EW) and God Gundam, since Unstoppable and Red are boosted this season. For a Red lineup, Char Aznable (UR, Support, CCA-MSV) raises the ATK and DEF of Red units in the same squad by 7%, so a team built around Nightingale (UR, Support) is also recommended."
    ],
    "new": [
-    "Todesritter",
-    "Annerose Rosenheim's Quin Mantha"
+    "Over.on",
+    "Legend Gundam"
    ],
    "tiers": {
     "SSS": [
@@ -83,6 +83,11 @@
      }
     ],
     "SS": [
+     {
+      "n": "Over.on",
+      "t": "UR SUP",
+      "i": "13342662/4cfc94042ab17499e7a865821f121136.webp"
+     },
      {
       "n": "Full Armor Hyaku Shiki Kai",
       "t": "EX ATK",
@@ -315,6 +320,11 @@
      }
     ],
     "A": [
+     {
+      "n": "Legend Gundam",
+      "t": "UR ATK",
+      "i": "13342661/8d22bcf3e4813ef460e77ae2ce1fb1c0.webp"
+     },
      {
       "n": "Annerose Rosenheim's Quin Mantha",
       "t": "UR DEF",
@@ -617,7 +627,7 @@
    "tab": "SSR dev & events",
    "title": "Strongest SSR units (development & events)",
    "url": "https://game8.jp/ggene-eternal/685124",
-   "updated": "Dec 8, 2026",
+   "updated": "Dec 12, 2026",
    "about": [
     "Game8's ranking of SSR-rarity units. Useful for picking which SSRs to build before you have many EX or UR units.",
     "Game8 splits this ranking in two. This tab covers units you get from Development or events. Gacha SSRs are on the SSR gacha tab.",
@@ -629,9 +639,7 @@
     "Earlier additions: Todesritter (SSR, Defense), Annerose Rosenheim's Quin Mantha (SSR, Support), Pale Rider (Space Type) (SSR, Support), Pale Rider (Ground Heavy Equipment Type) (SSR, Attack), Pale Rider Cavalry (SSR, Defense), Nu Gundam (Double Fin Funnels) (SSR, Support) and Destiny Impulse R (SSR, Defense) are at S, Travis Kirkland's ZII (SSR, Attack) and Vincent Gleissner's Pale Rider (SSR, Support) are at A, and Efreet Schneid (SSR, Attack) is at B."
    ],
    "new": [
-    "Todesritter",
-    "Annerose Rosenheim's Quin Mantha",
-    "Travis Kirkland's ZII"
+    "Baund Doc"
    ],
    "tiers": {
     "SSS": [
@@ -1173,6 +1181,11 @@
       "n": "Annerose Rosenheim's Quin Mantha",
       "t": "",
       "i": "13326910/1cbf9e758edec8e541b5737cb0e9b6a6.webp"
+     },
+     {
+      "n": "Baund Doc",
+      "t": "",
+      "i": "13343074/078bd69cec98c6d6f46da10325047627.webp"
      }
     ],
     "A": [
@@ -3674,7 +3687,7 @@
    "tab": "SP upgrade",
    "title": "Best units to SP upgrade",
    "url": "https://game8.jp/ggene-eternal/684033",
-   "updated": "Dec 8, 2026",
+   "updated": "Dec 12, 2026",
    "about": [
     "Which units to SP-upgrade first. Game8 ranks Attack, Support and Defense units in separate tables; here they share one tier list, Attack first in each tier. Use the type filter to see one role.",
     "Rarity tags are left off on this list because Game8 doesn't show them here."
@@ -3685,9 +3698,7 @@
     "For hard Eternal Road stages, focus on Attack units, since they deal the most damage. Defense units also gain survivability from their stat boosts, so the best approach is usually to SP-upgrade the units you can't clear Eternal Road without."
    ],
    "new": [
-    "Travis Kirkland's ZII",
-    "Annerose Rosenheim's Quin Mantha",
-    "Todesritter"
+    "Baund Doc"
    ],
    "groups": {
     "ATK": {
@@ -4759,6 +4770,11 @@
        "n": "Gundam Zirius",
        "t": "",
        "i": "13151661/984556b0d08d24aedc83194662d6dbaa.webp"
+      },
+      {
+       "n": "Baund Doc",
+       "t": "",
+       "i": "13343074/078bd69cec98c6d6f46da10325047627.webp"
       }
      ],
      "SS": [
@@ -5119,7 +5135,7 @@
    "tab": "SSP upgrade",
    "title": "Best units to SSP upgrade",
    "url": "https://game8.jp/ggene-eternal/750190",
-   "updated": "Dec 8, 2026",
+   "updated": "Dec 12, 2026",
    "about": [
     "Which units to SSP-upgrade first. Game8 ranks Attack, Support and Defense units in separate tables; here they share one tier list, Attack first in each tier. Use the type filter to see one role.",
     "Game8 doesn't label the three tables. Each was matched to a role by the role tags of the units inside it."
@@ -5132,9 +5148,7 @@
     "Support units that reach range 6 after SSP upgrading are also good picks. They can debuff without taking counterattacks, so you can spend the SP normally used for Range Boost on firepower or accuracy. No current UR unit has a range-6 weapon apart from character or tension conditions, so if you already have strong attack units, support units are good SSP candidates too."
    ],
    "new": [
-    "Travis Kirkland's ZII",
-    "Annerose Rosenheim's Quin Mantha",
-    "Todesritter"
+    "Baund Doc"
    ],
    "groups": {
     "ATK": {
@@ -6235,6 +6249,11 @@
        "n": "Gaia Gundam (Andrew Waltfeld)",
        "t": "",
        "i": "12161890/42a9ee7fc519e302e08cb2c59a9d3986.webp"
+      },
+      {
+       "n": "Baund Doc",
+       "t": "",
+       "i": "13343074/078bd69cec98c6d6f46da10325047627.webp"
       },
       {
        "n": "Pale Rider Cavalry",
