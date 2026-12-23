@@ -635,8 +635,8 @@
    ],
    "notes": [
     "The top SSS tier is unchanged this update.",
-    "<b>New: Baund Doc (SSR, Defense)</b> enters at S. It is easy to use with move 5 and range 5, and its attack and defense rise when it fights. It was added for Large-Scale Assault Event Vol. 3.",
-    "Earlier additions: Todesritter (SSR, Defense), Annerose Rosenheim's Quin Mantha (SSR, Support), Pale Rider (Space Type) (SSR, Support), Pale Rider (Ground Heavy Equipment Type) (SSR, Attack), Pale Rider Cavalry (SSR, Defense), Nu Gundam (Double Fin Funnels) (SSR, Support) and Destiny Impulse R (SSR, Defense) are at S, Travis Kirkland's ZII (SSR, Attack) and Vincent Gleissner's Pale Rider (SSR, Support) are at A, and Efreet Schneid (SSR, Attack) is at B."
+    "<b>New: Strike Gundam (SSR, Attack) and Aegis Gundam (SSR, Defense)</b>: Strike Gundam enters at S and Aegis Gundam at A. Both were added for the Spiral of Hatred event, and both can be fully limit-broken by progressing the event, so progress it during the event period.",
+    "Earlier additions: Baund Doc (SSR, Defense), Todesritter (SSR, Defense), Annerose Rosenheim's Quin Mantha (SSR, Support), Pale Rider (Space Type) (SSR, Support), Pale Rider (Ground Heavy Equipment Type) (SSR, Attack), Pale Rider Cavalry (SSR, Defense), Nu Gundam (Double Fin Funnels) (SSR, Support) and Destiny Impulse R (SSR, Defense) are at S, Travis Kirkland's ZII (SSR, Attack) and Vincent Gleissner's Pale Rider (SSR, Support) are at A, and Efreet Schneid (SSR, Attack) is at B."
    ],
    "new": [
     "Strike Gundam",
@@ -3704,8 +3704,10 @@
     "Rarity tags are left off on this list because Game8 doesn't show them here."
    ],
    "notes": [
-    "<b>New: Baund Doc (SSR, Defense)</b>: It is easy to use with move 5 and range 5, has an attack-down debuff weapon at range 5, and its attack and defense rise when it attacks. It is obtained by SP upgrade as the Large-Scale Assault Event Vol. 3 progresses and completes, so be sure to progress the event.",
-    "Todesritter, Travis Kirkland's ZII and Annerose Rosenheim's Quin Mantha were added earlier in the Missing Link event.",
+    "<b>New: Strike Gundam (SSR, Attack)</b>: It has a fan-shaped MAP weapon, its attack rises under an HP condition, and it can be fully limit-broken through the event.",
+    "<b>New: Aegis Gundam (SSR, Defense)</b>: It can debuff attack and physical weapons, has many tags, and can be fully limit-broken through the event.",
+    "Strike Gundam has high attack and a MAP weapon, so it is fine to SP-upgrade it with materials from the event.",
+    "Baund Doc was added earlier (Large-Scale Assault Event Vol. 3).",
     "For hard Eternal Road stages, focus on Attack units, since they deal the most damage. Defense units also gain survivability from their stat boosts, so the best approach is usually to SP-upgrade the units you can't clear Eternal Road without."
    ],
    "new": [
@@ -5163,8 +5165,10 @@
     "Game8 doesn't label the three tables. Each was matched to a role by the role tags of the units inside it."
    ],
    "notes": [
-    "<b>New: Baund Doc (SSR, Defense)</b>: Its move rises to 6, and an SSP weapon with a beam weapon debuff is added. It is easier to use as a tank, but it is not essential.",
-    "Todesritter, Travis Kirkland's ZII and Annerose Rosenheim's Quin Mantha were added earlier in the Missing Link event.",
+    "<b>New: Strike Gundam (SSR, Attack)</b>: Its MAP weapon ammo rises, and its SSP weapon POWER is on the low side.",
+    "<b>New: Aegis Gundam (SSR, Defense)</b>: It adds a MAP weapon, and its move becomes 6.",
+    "Strike Gundam has high attack and Aegis Gundam gets move 6, but neither is essential, so save your materials.",
+    "Baund Doc was added earlier (Large-Scale Assault Event Vol. 3).",
     "Low on attack units? Pick the Attack type first. SSP weapons have high accuracy, so Byarlant Custom 02 and Gundam Flauros \"Ryusei-Go\" become much more usable.",
     "Eternal Road also has missions limited to Development or Other units, so these units can be strong alternatives to gacha-exclusive units.",
     "Support units that reach range 6 after SSP upgrading are also good picks. They can debuff without taking counterattacks, so you can spend the SP normally used for Range Boost on firepower or accuracy. No current UR unit has a range-6 weapon apart from character or tension conditions, so if you already have strong attack units, support units are good SSP candidates too."
