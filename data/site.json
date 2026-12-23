@@ -627,7 +627,7 @@
    "tab": "SSR dev & events",
    "title": "Strongest SSR units (development & events)",
    "url": "https://game8.jp/ggene-eternal/685124",
-   "updated": "Dec 12, 2026",
+   "updated": "Dec 23, 2026",
    "about": [
     "Game8's ranking of SSR-rarity units. Useful for picking which SSRs to build before you have many EX or UR units.",
     "Game8 splits this ranking in two. This tab covers units you get from Development or events. Gacha SSRs are on the SSR gacha tab.",
@@ -639,7 +639,8 @@
     "Earlier additions: Todesritter (SSR, Defense), Annerose Rosenheim's Quin Mantha (SSR, Support), Pale Rider (Space Type) (SSR, Support), Pale Rider (Ground Heavy Equipment Type) (SSR, Attack), Pale Rider Cavalry (SSR, Defense), Nu Gundam (Double Fin Funnels) (SSR, Support) and Destiny Impulse R (SSR, Defense) are at S, Travis Kirkland's ZII (SSR, Attack) and Vincent Gleissner's Pale Rider (SSR, Support) are at A, and Efreet Schneid (SSR, Attack) is at B."
    ],
    "new": [
-    "Baund Doc"
+    "Strike Gundam",
+    "Aegis Gundam"
    ],
    "tiers": {
     "SSS": [
@@ -1186,6 +1187,11 @@
       "n": "Baund Doc",
       "t": "",
       "i": "13343074/078bd69cec98c6d6f46da10325047627.webp"
+     },
+     {
+      "n": "Strike Gundam",
+      "t": "",
+      "i": "13408758/4367009475816becd4631a66fe8f2396.webp"
      }
     ],
     "A": [
@@ -1588,6 +1594,11 @@
       "n": "Travis Kirkland's ZII",
       "t": "",
       "i": "13326911/ed7d4a79ed6a20b5f88b926e7b44ac78.webp"
+     },
+     {
+      "n": "Aegis Gundam",
+      "t": "",
+      "i": "13408759/5e34fa488930976f12f5afca13467b78.webp"
      }
     ],
     "B": [
@@ -3687,7 +3698,7 @@
    "tab": "SP upgrade",
    "title": "Best units to SP upgrade",
    "url": "https://game8.jp/ggene-eternal/684033",
-   "updated": "Dec 12, 2026",
+   "updated": "Dec 23, 2026",
    "about": [
     "Which units to SP-upgrade first. Game8 ranks Attack, Support and Defense units in separate tables; here they share one tier list, Attack first in each tier. Use the type filter to see one role.",
     "Rarity tags are left off on this list because Game8 doesn't show them here."
@@ -3698,7 +3709,8 @@
     "For hard Eternal Road stages, focus on Attack units, since they deal the most damage. Defense units also gain survivability from their stat boosts, so the best approach is usually to SP-upgrade the units you can't clear Eternal Road without."
    ],
    "new": [
-    "Baund Doc"
+    "Strike Gundam",
+    "Aegis Gundam"
    ],
    "groups": {
     "ATK": {
@@ -3906,6 +3918,11 @@
        "n": "Gundam Burnlapius (PX Mode)",
        "t": "",
        "i": "13220329/1fba42041c8812fda8410ed3bd6b699a.webp"
+      },
+      {
+       "n": "Strike Gundam",
+       "t": "",
+       "i": "13408758/4367009475816becd4631a66fe8f2396.webp"
       }
      ],
      "A": [
@@ -4965,9 +4982,14 @@
      ],
      "B": [
       {
-       "n": "Gundam Lfrith Thorn (with Gundvolva)",
+       "n": "Gaia Gundam (Andrew Waltfeld)",
        "t": "",
-       "i": "12161885/24c333ece0309b262019c1d8d73801af.webp"
+       "i": "12161890/42a9ee7fc519e302e08cb2c59a9d3986.webp"
+      },
+      {
+       "n": "Aegis Gundam",
+       "t": "",
+       "i": "13408759/5e34fa488930976f12f5afca13467b78.webp"
       },
       {
        "n": "Gundam Burnlapius",
@@ -5025,14 +5047,14 @@
        "i": "12254393/d6b79474c01ce803724cd36a1cb40355.webp"
       },
       {
-       "n": "Gaia Gundam (Andrew Waltfeld)",
-       "t": "",
-       "i": "12161890/42a9ee7fc519e302e08cb2c59a9d3986.webp"
-      },
-      {
        "n": "Haro",
        "t": "",
        "i": "11264890/007d3bbcb0ce8f123fdb175349a10121.jpeg"
+      },
+      {
+       "n": "Gundam Lfrith Thorn (with Gundvolva)",
+       "t": "",
+       "i": "12161885/24c333ece0309b262019c1d8d73801af.webp"
       },
       {
        "n": "Blue Destiny Unit 3 [EXAM]",
@@ -5135,7 +5157,7 @@
    "tab": "SSP upgrade",
    "title": "Best units to SSP upgrade",
    "url": "https://game8.jp/ggene-eternal/750190",
-   "updated": "Dec 12, 2026",
+   "updated": "Dec 23, 2026",
    "about": [
     "Which units to SSP-upgrade first. Game8 ranks Attack, Support and Defense units in separate tables; here they share one tier list, Attack first in each tier. Use the type filter to see one role.",
     "Game8 doesn't label the three tables. Each was matched to a role by the role tags of the units inside it."
@@ -5148,7 +5170,8 @@
     "Support units that reach range 6 after SSP upgrading are also good picks. They can debuff without taking counterattacks, so you can spend the SP normally used for Range Boost on firepower or accuracy. No current UR unit has a range-6 weapon apart from character or tension conditions, so if you already have strong attack units, support units are good SSP candidates too."
    ],
    "new": [
-    "Baund Doc"
+    "Strike Gundam",
+    "Aegis Gundam"
    ],
    "groups": {
     "ATK": {
@@ -5320,9 +5343,14 @@
      ],
      "A": [
       {
-       "n": "Gundam Schwarzette",
+       "n": "Hyperion Gundam",
        "t": "SSR ATK",
-       "i": "12162409/1dfc33073390441572b3de21a5f1bc60.webp"
+       "i": "12306093/8dae1da1af7fc393bf253e056c3f4adf.webp"
+      },
+      {
+       "n": "Strike Gundam",
+       "t": "",
+       "i": "13408758/4367009475816becd4631a66fe8f2396.webp"
       },
       {
        "n": "Gelgoog Ground Type (Visch Donahue)",
@@ -5380,14 +5408,14 @@
        "i": "12305528/659952cbf9aece4bd338184130dc8ab8.webp"
       },
       {
-       "n": "Hyperion Gundam",
-       "t": "SSR ATK",
-       "i": "12306093/8dae1da1af7fc393bf253e056c3f4adf.webp"
-      },
-      {
        "n": "S Gundam",
        "t": "",
        "i": "11264885/66049af3a947576f12d28c43416b49f2.jpeg"
+      },
+      {
+       "n": "Gundam Schwarzette",
+       "t": "SSR ATK",
+       "i": "12162409/1dfc33073390441572b3de21a5f1bc60.webp"
       },
       {
        "n": "Infinite Justice Gundam",
@@ -6343,9 +6371,14 @@
      ],
      "A": [
       {
-       "n": "Gundam AGE-2 Normal",
+       "n": "Full Armor 0 Gundam",
        "t": "SSR DEF",
-       "i": "12353389/07dc36f4109158b27130c487dc007df4.webp"
+       "i": "12444067/50ac83c452b296d822ce70248cc6773b.webp"
+      },
+      {
+       "n": "Aegis Gundam",
+       "t": "",
+       "i": "13408759/5e34fa488930976f12f5afca13467b78.webp"
       },
       {
        "n": "Todesritter",
@@ -6383,14 +6416,14 @@
        "i": "12530675/fcfdc353c7acd92f19fbcf3f9fdd1e22.webp"
       },
       {
-       "n": "Full Armor 0 Gundam",
-       "t": "SSR DEF",
-       "i": "12444067/50ac83c452b296d822ce70248cc6773b.webp"
-      },
-      {
        "n": "Gundam Mk-III",
        "t": "",
        "i": "11264859/d46ee915c2c1445039f9fdb0cd2d533f.jpeg"
+      },
+      {
+       "n": "Gundam AGE-2 Normal",
+       "t": "SSR DEF",
+       "i": "12353389/07dc36f4109158b27130c487dc007df4.webp"
       },
       {
        "n": "Gundam AGE-1 Unit 2 Assault Jacket",
