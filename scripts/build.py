@@ -96,7 +96,7 @@ def soshage_meta(data):
             for r in l["rows"]:
                 # Game8's series name -> soshage's English name and logo
                 s = by_ja.get(_norm(r["s"]))
-                r["en"] = s["en"] if s else r["label"]
+                r["en"] = r.get("fam") or (s["en"] if s else r["label"])
                 r["img"] = logo(s) if s and s.get("logo") else (f"https://img.game8.jp/{r['logo']}/show" if r.get("logo") else None)
         for gname, g in (l["groups"].items() if "groups" in l else
                          [("", _row_units(l))] if "rows" in l else [("", l["tiers"])]):
@@ -147,8 +147,64 @@ def soshage_meta(data):
     data["sosMissing"] = missing
 
 
+TIER_ORDER = ["SSS", "SS", "S", "A", "B", "C", "D"]
+
+
+def extra_series_rows(data, min_units=3):
+    """Game8's series table covers only some series. Add a row for every other series family
+    (the same families as the series filter) that has at least min_units units on the site,
+    ranked from this site's own lists: UR/EX units by their UR tier first, then SSR units by
+    their SSR tier. These rows have no Game8 page."""
+    lists = {l["id"]: l for l in data["lists"]}
+    bys = lists.get("byseries")
+    gpath = ROOT / "data/series.json"
+    if not bys or not gpath.exists():
+        return
+    gseries = json.loads(gpath.read_text())["units"]
+    bys["rows"] = [r for r in bys["rows"] if not r.get("auto")]
+    have = {f for r in bys["rows"] for f in families([r["s"]])}
+    ranked = []  # (group, tier index, order seen, tier, unit)
+    for gi, lid in enumerate(("strongest", "ssr")):
+        for tier, units in (lists.get(lid, {}).get("tiers") or {}).items():
+            for u in units:
+                u = dict(u)
+                if lid == "ssr" and not any(x in u["t"].split() for x in ("SSR", "SR", "UR", "EX")):
+                    u["t"] = ("SSR " + u["t"]).strip()
+                ranked.append((gi, TIER_ORDER.index(tier) if tier in TIER_ORDER else 9, len(ranked), tier, u))
+    ranked.sort(key=lambda x: x[:3])
+    per = {}
+    for _, _, _, tier, u in ranked:
+        jp = gseries.get(u["n"], [])
+        for f in families(jp):
+            if f in have:
+                continue
+            row = per.setdefault(f, {"seen": set(), "list": [], "jp": {}})
+            if (u["n"], u["t"]) in row["seen"]:
+                continue
+            row["seen"].add((u["n"], u["t"]))
+            row["list"].append((tier, u))
+            for j in jp:
+                if families([j]) == [f]:
+                    row["jp"][j] = row["jp"].get(j, 0) + 1
+    for f in ORDER:
+        row = per.get(f)
+        if not row or len(row["list"]) < min_units:
+            continue
+        tiers = {}
+        for tier, u in row["list"]:
+            tiers.setdefault(tier, []).append(u)
+        main = max(row["jp"], key=row["jp"].get) if row["jp"] else f  # its most common series, for the logo
+        bys["rows"].append({"s": main, "label": f, "fam": f, "logo": None, "page": None, "auto": 1,
+                            "units": [u for _, u in row["list"][:5]],
+                            "tiers": {k: tiers[k] for k in TIER_ORDER if k in tiers}})
+    if any(r.get("auto") for r in bys["rows"]):
+        bys["about"] = bys["about"] + ["Game8 only ranks some series. The rows after SEED Destiny cover the rest: "
+                                       "they are built from this site's own tiers, UR and EX units first, then SSR units."]
+
+
 def page(template="template.html"):
     data = json.loads((ROOT / "data/site.json").read_text())
+    extra_series_rows(data)
     series_meta(data)
     soshage_meta(data)
     if data.get("sosMissing"):
