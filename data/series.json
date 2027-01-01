@@ -91,6 +91,7 @@
   "機動戦士ガンダムSEED ASTRAY 天空の皇女": "12162309/d4226ca8a7db3df47a223788f68c05ae.webp",
   "機動戦士ガンダムSEED C.E.73 STARGAZER": "12654007/1c7c83ceb2698b0b8a05295870458738.webp",
   "機動戦士ガンダムSEED DESTINY": "11294077/6bbccbabb4f871d4aa20410188391046.png",
+  "機動戦士ガンダムSEED DESTINY ASTRAY R": "13284453/6d10464a1e8a10c0946f92db57af550b.webp",
   "機動戦士ガンダムSEED FREEDOM": "11263383/cf8c9c498fda40073595aabcc2e92018.png",
   "機動戦士ガンダムSEED MSV": "11263403/9500146fe1ab742f9aee7f721e30ee4f.png",
   "機動戦士ガンダムSEED Recollection": "11294073/b72f6b90751a1ed7d9cd158e83aba39c.png",
@@ -98,8 +99,10 @@
   "機動戦士ガンダムSEED X ASTRAY": "11294074/8631e94a7588d1f7a35bca7c2031c640.png",
   "機動戦士ガンダムUC": "11263356/9549c0f358ae90dce72d7f2f3f897ae2.png",
   "機動戦士ガンダムZZ": "11263406/ac896d17f2c03e94d77eaa6dd2152627.png",
+  "機動戦士ガンダムエイト": "13151736/6875cc4686771e4e0237d2c6b36e06ae.webp",
   "機動戦士ガンダムサンダーボルト": "11558864/2f673a3bf7a996f4949d8cecc688da79.webp",
   "機動戦士ガンダム外伝 THE BLUE DESTINY": "11263365/51e00cf14a97fb8bc2ae9f9bef89beb9.png",
+  "機動戦士ガンダム外伝 コロニーの落ちた地で": "13104459/928b83d1d40239ff556db210e8fd05b0.webp",
   "機動戦士ガンダム外伝 ザ・ブルー・ディスティニー": "11263355/366a655e50ca16c25327438bad146fa1.png",
   "機動戦士ガンダム外伝 ミッシングリンク": "11263400/d1d31ea3dbd6ee4a3aae1244b978fa4d.png",
   "機動戦士ガンダム戦記 BATTLEFIELD RECORD U.C.0081": "11263360/2779776760b8ac7f2ebe9d26b8c83131.png",
@@ -298,6 +301,9 @@
   "Destiny Gundam": [
    "機動戦士ガンダムSEED DESTINY"
   ],
+  "Destiny Gundam Spec II": [
+   "機動戦士ガンダムSEED FREEDOM"
+  ],
   "Destiny Impulse": [
    "機動戦士ガンダムSEED MSV",
    "機動戦士ガンダムSEED DESTINY"
@@ -437,6 +443,9 @@
    "機動新世紀ガンダムX"
   ],
   "G-Self": [
+   "Gのレコンギスタ"
+  ],
+  "G-Self Perfect Pack": [
    "Gのレコンギスタ"
   ],
   "G-Xiphos": [
@@ -1076,6 +1085,9 @@
   ],
   "Justice Gundam [METEOR]": [
    "機動戦士ガンダムSEED"
+  ],
+  "Kabakali": [
+   "Gのレコンギスタ"
   ],
   "Knight Gundam": [
    "SDガンダム外伝 ジークジオン編"

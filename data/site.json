@@ -5,7 +5,7 @@
    "tab": "UR",
    "title": "Strongest UR units (high difficulty)",
    "url": "https://game8.jp/ggene-eternal/682964",
-   "updated": "Dec 12, 2026",
+   "updated": "Jan 1, 2027",
    "about": [
     "This is Game8's main tier table for UR units (including their EX forms) in high-difficulty content. It has 91 units. Tiers run from SSS (Tier 0) down to D (Tier 6). Higher-tier units have better firepower or survivability and can be used in more quests.",
     "Each role is judged on its own terms. Attack units are rated on single-hit damage. Support units are rated on how many range-5 debuff weapons they carry and on their abilities. Defense units are rated on shields, damage reduction and similar defensive tools.",
@@ -22,11 +22,24 @@
     "Best in Master League Season 19: Nightingale and Gundam F91 (Twin V.S.B.R.). One-Shot Killer and Unstoppable are boosted this season, and units with the Red or White tag get up to 70% higher stats. The map lines enemies up five in a vertical row, so Nightingale, whose MAP weapon can hit three of them, and the high-damage F91 stand out."
    ],
    "new": [
-    "Over.on",
-    "Legend Gundam"
+    "Destiny Gundam Spec II",
+    "G-Self Perfect Pack",
+    "Kabakali"
    ],
    "tiers": {
     "SSS": [
+     {
+      "n": "Destiny Gundam Spec II",
+      "t": "UR SUP",
+      "i": "13437659/ba72f298ed9cf301abcd3336d1218b50.webp",
+      "b": "L"
+     },
+     {
+      "n": "G-Self Perfect Pack",
+      "t": "UR ATK",
+      "i": "13437660/f0affc487462de2f9f347be831675caa.webp",
+      "b": "L"
+     },
      {
       "n": "Todesritter",
       "t": "UR ATK",
@@ -49,12 +62,6 @@
       "n": "V2 Assault-Buster Gundam",
       "t": "EX ATK",
       "i": "13044698/a712860ae79ebbc4a4264c00b018d420.webp",
-      "b": "L"
-     },
-     {
-      "n": "Altron Gundam (EW)",
-      "t": "EX SUP",
-      "i": "12818350/cc63336b44e70346f4483028ea0598fc.webp",
       "b": "L"
      },
      {
@@ -84,14 +91,27 @@
     ],
     "SS": [
      {
+      "n": "Kabakali",
+      "t": "UR ATK",
+      "i": "13437662/630354feae978decf17bdeb44ea08f4f.webp",
+      "b": "N"
+     },
+     {
       "n": "Over.on",
       "t": "UR SUP",
-      "i": "13342662/4cfc94042ab17499e7a865821f121136.webp"
+      "i": "13342662/4cfc94042ab17499e7a865821f121136.webp",
+      "b": "N"
      },
      {
       "n": "Full Armor Hyaku Shiki Kai",
       "t": "EX ATK",
       "i": "12926697/ff0eb1614254ff30d2103d368179b604.webp",
+      "b": "L"
+     },
+     {
+      "n": "Altron Gundam (EW)",
+      "t": "EX SUP",
+      "i": "12818350/cc63336b44e70346f4483028ea0598fc.webp",
       "b": "L"
      },
      {
@@ -323,7 +343,8 @@
      {
       "n": "Legend Gundam",
       "t": "UR ATK",
-      "i": "13342661/8d22bcf3e4813ef460e77ae2ce1fb1c0.webp"
+      "i": "13342661/8d22bcf3e4813ef460e77ae2ce1fb1c0.webp",
+      "b": "N"
      },
      {
       "n": "Annerose Rosenheim's Quin Mantha",
@@ -627,7 +648,7 @@
    "tab": "SSR dev & events",
    "title": "Strongest SSR units (development & events)",
    "url": "https://game8.jp/ggene-eternal/685124",
-   "updated": "Dec 23, 2026",
+   "updated": "Jan 1, 2027",
    "about": [
     "Game8's ranking of SSR-rarity units. Useful for picking which SSRs to build before you have many EX or UR units.",
     "Game8 splits this ranking in two. This tab covers units you get from Development or events. Gacha SSRs are on the SSR gacha tab.",
@@ -639,8 +660,22 @@
     "Earlier additions: Baund Doc (SSR, Defense), Todesritter (SSR, Defense), Annerose Rosenheim's Quin Mantha (SSR, Support), Pale Rider (Space Type) (SSR, Support), Pale Rider (Ground Heavy Equipment Type) (SSR, Attack), Pale Rider Cavalry (SSR, Defense), Nu Gundam (Double Fin Funnels) (SSR, Support) and Destiny Impulse R (SSR, Defense) are at S, Travis Kirkland's ZII (SSR, Attack) and Vincent Gleissner's Pale Rider (SSR, Support) are at A, and Efreet Schneid (SSR, Attack) is at B."
    ],
    "new": [
-    "Strike Gundam",
-    "Aegis Gundam"
+    "G-Self High Torque Pack",
+    "G-Self Perfect Pack",
+    "G-Self Assault Pack",
+    "Yggdrasill",
+    "G-Self Atmospheric Pack",
+    "Trinity",
+    "Dharma",
+    "Kabakali",
+    "G-Rach",
+    "G-Self Space Pack",
+    "Montero",
+    "G-Lucifer",
+    "G-Arcane Full Dress",
+    "G-Self Tricky Pack",
+    "G-Self Reflector Pack",
+    "Gaeon"
    ],
    "tiers": {
     "SSS": [
@@ -810,6 +845,26 @@
       "n": "V2 Gundam",
       "t": "SSR ATK",
       "i": "13046413/12574985cd4fa796468071e636ef057f.webp"
+     },
+     {
+      "n": "G-Self High Torque Pack",
+      "t": "",
+      "i": "13439353/cbce6099b7caf0923cdef36cbd0479e9.webp"
+     },
+     {
+      "n": "G-Self Perfect Pack",
+      "t": "",
+      "i": "13439527/a80e8bf74211ab13fffa63ce58ff65a6.webp"
+     },
+     {
+      "n": "G-Self Assault Pack",
+      "t": "",
+      "i": "13439368/f9eded90ce38b15b41aa3cad5ef3f2fb.webp"
+     },
+     {
+      "n": "Yggdrasill",
+      "t": "",
+      "i": "13439386/5b0a5914536d1bfd9f0a620ffd07ff14.webp"
      }
     ],
     "S": [
@@ -1192,6 +1247,31 @@
       "n": "Strike Gundam",
       "t": "",
       "i": "13408758/4367009475816becd4631a66fe8f2396.webp"
+     },
+     {
+      "n": "G-Self Atmospheric Pack",
+      "t": "",
+      "i": "13439338/85309e030076ebfdd952fd8ca7dede9d.webp"
+     },
+     {
+      "n": "Trinity",
+      "t": "",
+      "i": "13439376/5cffe99f7ead7bbdc5a4b7af7cf78d4a.webp"
+     },
+     {
+      "n": "Dharma",
+      "t": "",
+      "i": "13439380/accf96965833f5c24c14b569309455fd.webp"
+     },
+     {
+      "n": "Kabakali",
+      "t": "",
+      "i": "13439384/3ff4e9bc3813a3d53dbcd375cf344efd.webp"
+     },
+     {
+      "n": "G-Rach",
+      "t": "",
+      "i": "13439391/fdd51b500ca0aa96343d35c6a382bdad.webp"
      }
     ],
     "A": [
@@ -1599,6 +1679,36 @@
       "n": "Aegis Gundam",
       "t": "",
       "i": "13408759/5e34fa488930976f12f5afca13467b78.webp"
+     },
+     {
+      "n": "G-Self Space Pack",
+      "t": "",
+      "i": "13439331/9d45c7945f2ec1d16c46aab3ea5338a9.webp"
+     },
+     {
+      "n": "Montero",
+      "t": "",
+      "i": "13439340/c69b9a97c75a4fc269d1d9b12c364271.webp"
+     },
+     {
+      "n": "G-Lucifer",
+      "t": "",
+      "i": "13439346/0e98b0a12ce3b19eac89490663c83b99.webp"
+     },
+     {
+      "n": "G-Arcane Full Dress",
+      "t": "",
+      "i": "13439349/3b2168106092c0fb6d491cf0e6e827b2.webp"
+     },
+     {
+      "n": "G-Self Tricky Pack",
+      "t": "",
+      "i": "13439360/d5107b0b3e333dbb71a16c2108547be4.webp"
+     },
+     {
+      "n": "G-Self Reflector Pack",
+      "t": "",
+      "i": "13439363/54c463cc0cc7730f65cb24cbebf5e71c.webp"
      }
     ],
     "B": [
@@ -1796,6 +1906,11 @@
       "n": "Gundam Burnlapius",
       "t": "",
       "i": "13220690/e9bffd41d5b79a9583ba48b50d3d8283.webp"
+     },
+     {
+      "n": "Gaeon",
+      "t": "",
+      "i": "13439394/bbf0f1df4fa29bf25152254b45ea1498.webp"
      }
     ],
     "C": [
@@ -1867,7 +1982,7 @@
    "tab": "SSR gacha",
    "title": "Strongest SSR gacha units",
    "url": "https://game8.jp/ggene-eternal/685124",
-   "updated": "Dec 1, 2026",
+   "updated": "Jan 1, 2027",
    "about": [
     "The gacha half of Game8's SSR ranking. These are SSR units you pull from banners rather than build through Development or get from events.",
     "Game8 shows this table under the Gacha tab of the same SSR ranking page."
@@ -1876,9 +1991,11 @@
     "Game8 gives no per-tier reasons for this table. The latest additions this update all landed in the Development & events list."
    ],
    "new": [
-    "Pale Rider Cavalry",
-    "Vincent Gleissner's Pale Rider",
-    "Efreet Schneid"
+    "Kerbes's Zansgatt",
+    "Mask's Mack Knife",
+    "Gaitrash",
+    "Heine Westenfluss's Destiny Gundam",
+    "Klim Nick's Space Jahannam"
    ],
    "tiers": {
     "SSS": [
@@ -2232,6 +2349,26 @@
       "n": "Vincent Gleissner's Pale Rider",
       "t": "",
       "i": "13282934/58254b6e16d8a93c53b3e73b119e90ae.webp"
+     },
+     {
+      "n": "Kerbes's Zansgatt",
+      "t": "",
+      "i": "13438355/43af7fbde1f3e6471d8cc64e36d3a263.webp"
+     },
+     {
+      "n": "Mask's Mack Knife",
+      "t": "",
+      "i": "13438352/527b641c2695f2e8360abdd270522e50.webp"
+     },
+     {
+      "n": "Gaitrash",
+      "t": "",
+      "i": "13438359/4873d831978892f14cb422bce403f285.webp"
+     },
+     {
+      "n": "Heine Westenfluss's Destiny Gundam",
+      "t": "",
+      "i": "13438360/aed82b853b5b53907021e6b90b65b59d.webp"
      }
     ],
     "B": [
@@ -2394,6 +2531,11 @@
       "n": "Efreet Schneid",
       "t": "",
       "i": "13282931/6cecd36d4fd6daa99174b98b66c34c7a.webp"
+     },
+     {
+      "n": "Klim Nick's Space Jahannam",
+      "t": "",
+      "i": "13438353/65694fc3969551898a7df4f0dc2c08aa.webp"
      }
     ],
     "C": [
@@ -2585,7 +2727,7 @@
    "tab": "Development",
    "title": "Best units to develop",
    "url": "https://game8.jp/ggene-eternal/684941",
-   "updated": "Dec 8, 2026",
+   "updated": "Jan 1, 2027",
    "about": [
     "Priority list for regular and event Development (turning units you own into new ones through the development tree).",
     "Develop high-firepower Attack units first, such as 00 Raiser (Final Battle) and Phenex (Destroy Mode). If you are short on damage dealers, work through Tier 0 first.",
@@ -2600,9 +2742,19 @@
     "Units with wide MAP weapons are also recommended. MAP weapons are useful for hitting several enemies at once, so check whether a unit has one before developing it."
    ],
    "new": [
-    "Todesritter",
-    "Annerose Rosenheim's Quin Mantha",
-    "Travis Kirkland's ZII"
+    "G-Self High Torque Pack",
+    "G-Self Perfect Pack",
+    "G-Self Assault Pack",
+    "Yggdrasill",
+    "Trinity",
+    "Dharma",
+    "Kabakali",
+    "G-Rach",
+    "G-Self Reflector Pack",
+    "G-Self Tricky Pack",
+    "G-Arcane Full Dress",
+    "G-Lucifer",
+    "Gaeon"
    ],
    "tiers": {
     "SSS": [
@@ -2639,19 +2791,9 @@
     ],
     "SS": [
      {
-      "n": "Gublo (Thunderbolt)",
-      "t": "SSR ATK",
-      "i": "12570901/0751eec5d45d935a426a9ff0051f5dd5.webp"
-     },
-     {
-      "n": "Cherudim Gundam GNHW/R",
-      "t": "SSR DEF",
-      "i": "12444078/fa402867916a6fa39b2ce23b1bcaea5a.webp"
-     },
-     {
-      "n": "Seravee Gundam GNHW/B",
-      "t": "SSR SUP",
-      "i": "12444080/2e81519b237775149effe5aaa5fd1d56.webp"
+      "n": "Sorcerer ν Gundam",
+      "t": "SD SSR SUP",
+      "i": "12892210/3da80684df2bccb51ab995b2a25eb385.webp"
      },
      {
       "n": "Reborns Gundam",
@@ -2684,9 +2826,9 @@
       "i": "12565176/3f722f83bdf4962aa54b4ab48f495467.webp"
      },
      {
-      "n": "Gundam Calibarn",
-      "t": "SSR SUP",
-      "i": "12162407/3e24a8efb93e190b5e4521aeae49d3ad.webp"
+      "n": "Gublo (Thunderbolt)",
+      "t": "SSR ATK",
+      "i": "12570901/0751eec5d45d935a426a9ff0051f5dd5.webp"
      },
      {
       "n": "Martial Artist Nemo",
@@ -2699,9 +2841,9 @@
       "i": "12892209/65fb896ea7a3fd341df5ea7b058a4b7e.webp"
      },
      {
-      "n": "Sorcerer ν Gundam",
-      "t": "SD SSR SUP",
-      "i": "12892210/3da80684df2bccb51ab995b2a25eb385.webp"
+      "n": "Seravee Gundam GNHW/B",
+      "t": "SSR SUP",
+      "i": "12444080/2e81519b237775149effe5aaa5fd1d56.webp"
      },
      {
       "n": "Netix",
@@ -2724,9 +2866,29 @@
       "i": "13047149/7b2d666dffed32bb27c857983dccdbb9.webp"
      },
      {
-      "n": "Neo Zeong",
-      "t": "ATK",
-      "i": "11817035/99a092bb4122429b47740ea78131d895.webp"
+      "n": "G-Self High Torque Pack",
+      "t": "",
+      "i": "13439353/cbce6099b7caf0923cdef36cbd0479e9.webp"
+     },
+     {
+      "n": "G-Self Perfect Pack",
+      "t": "",
+      "i": "13439527/a80e8bf74211ab13fffa63ce58ff65a6.webp"
+     },
+     {
+      "n": "G-Self Assault Pack",
+      "t": "",
+      "i": "13439368/f9eded90ce38b15b41aa3cad5ef3f2fb.webp"
+     },
+     {
+      "n": "Yggdrasill",
+      "t": "",
+      "i": "13439386/5b0a5914536d1bfd9f0a620ffd07ff14.webp"
+     },
+     {
+      "n": "Gundam GP03",
+      "t": "SSR ATK",
+      "i": "11847488/f9f87f4aafdc2a3de6b22572760582f4.webp"
      },
      {
       "n": "Wing Gundam Zero",
@@ -2764,14 +2926,14 @@
       "i": "11817036/868ff19376aca6679174f2840bd93c2f.webp"
      },
      {
+      "n": "Neo Zeong",
+      "t": "ATK",
+      "i": "11817035/99a092bb4122429b47740ea78131d895.webp"
+     },
+     {
       "n": "Gundam Aerial Rebuild",
       "t": "ATK",
       "i": "11273710/4deb8002bb985ad651a1162632c9eb98.png"
-     },
-     {
-      "n": "Gundam GP03",
-      "t": "SSR ATK",
-      "i": "11847488/f9f87f4aafdc2a3de6b22572760582f4.webp"
      },
      {
       "n": "Gundam Kimaris Vidar",
@@ -2804,6 +2966,16 @@
       "i": "12162196/1380cc3913372c5b27b92057205de7e3.webp"
      },
      {
+      "n": "Gundam Calibarn",
+      "t": "SSR SUP",
+      "i": "12162407/3e24a8efb93e190b5e4521aeae49d3ad.webp"
+     },
+     {
+      "n": "Cherudim Gundam GNHW/R",
+      "t": "SSR DEF",
+      "i": "12444078/fa402867916a6fa39b2ce23b1bcaea5a.webp"
+     },
+     {
       "n": "Freedom Gundam",
       "t": "SR ATK",
       "i": "11294917/b4ed8f9f0cf03839804c6309f7699164.jpeg"
@@ -2811,19 +2983,9 @@
     ],
     "S": [
      {
-      "n": "V2 Buster Gundam",
-      "t": "SSR SUP",
-      "i": "13047146/5c44a683334b6749e6ae5bca82a87d03.webp"
-     },
-     {
-      "n": "Gundam AGE-1 Unit 2 Assault Jacket",
-      "t": "SSR DEF",
-      "i": "12353392/39ec3d8adbf363a190687a679b8df5cb.webp"
-     },
-     {
-      "n": "Gundam AGE-2 Double Bullet",
+      "n": "Gottratan",
       "t": "SSR ATK",
-      "i": "12353387/06d25011a6fdd2d80a2745fd2c884c28.webp"
+      "i": "13046426/86fc972e0df67741841fdaea9dc1b598.webp"
      },
      {
       "n": "Chronos",
@@ -2876,9 +3038,9 @@
       "i": "13011297/db3097df9ba96baed4a0eb3f1034a679.webp"
      },
      {
-      "n": "Hyperion Gundam",
-      "t": "SSR ATK",
-      "i": "12306093/8dae1da1af7fc393bf253e056c3f4adf.webp"
+      "n": "V2 Buster Gundam",
+      "t": "SSR SUP",
+      "i": "13047146/5c44a683334b6749e6ae5bca82a87d03.webp"
      },
      {
       "n": "Rig Contio",
@@ -2891,9 +3053,9 @@
       "i": "13047143/6554c3e3f923223084be5fae8567d78d.webp"
      },
      {
-      "n": "Gottratan",
+      "n": "Gundam AGE-2 Double Bullet",
       "t": "SSR ATK",
-      "i": "13046426/86fc972e0df67741841fdaea9dc1b598.webp"
+      "i": "12353387/06d25011a6fdd2d80a2745fd2c884c28.webp"
      },
      {
       "n": "Doggorla",
@@ -2936,9 +3098,29 @@
       "i": "13326910/1cbf9e758edec8e541b5737cb0e9b6a6.webp"
      },
      {
-      "n": "Kshatriya Repaired",
-      "t": "SUP",
-      "i": "11817034/f7db280645af7d810968c39b31ce0052.webp"
+      "n": "Trinity",
+      "t": "",
+      "i": "13439376/5cffe99f7ead7bbdc5a4b7af7cf78d4a.webp"
+     },
+     {
+      "n": "Dharma",
+      "t": "",
+      "i": "13439380/accf96965833f5c24c14b569309455fd.webp"
+     },
+     {
+      "n": "Kabakali",
+      "t": "",
+      "i": "13439384/3ff4e9bc3813a3d53dbcd375cf344efd.webp"
+     },
+     {
+      "n": "G-Rach",
+      "t": "",
+      "i": "13439391/fdd51b500ca0aa96343d35c6a382bdad.webp"
+     },
+     {
+      "n": "Gundam Barbatos Lupus",
+      "t": "SSR ATK",
+      "i": "11932446/d934a0e0272fe0b8a26725dd1081a7a7.webp"
      },
      {
       "n": "Zeta Gundam",
@@ -3001,14 +3183,14 @@
       "i": "11817043/3deb8045a74917e436e6bacbe201b014.webp"
      },
      {
+      "n": "Kshatriya Repaired",
+      "t": "SUP",
+      "i": "11817034/f7db280645af7d810968c39b31ce0052.webp"
+     },
+     {
       "n": "Master Gundam",
       "t": "ATK",
       "i": "11273590/d8e3ea03da0fb259f8f3598f73f08b2e.png"
-     },
-     {
-      "n": "Gundam Barbatos Lupus",
-      "t": "SSR ATK",
-      "i": "11932446/d934a0e0272fe0b8a26725dd1081a7a7.webp"
      },
      {
       "n": "Blue Destiny Unit 3 [EXAM]",
@@ -3059,98 +3241,23 @@
       "n": "Gundam Virsago Chest Break",
       "t": "SSR ATK",
       "i": "12254693/257c2b4d0a12ede2e80be5905324f903.webp"
+     },
+     {
+      "n": "Hyperion Gundam",
+      "t": "SSR ATK",
+      "i": "12306093/8dae1da1af7fc393bf253e056c3f4adf.webp"
+     },
+     {
+      "n": "Gundam AGE-1 Unit 2 Assault Jacket",
+      "t": "SSR DEF",
+      "i": "12353392/39ec3d8adbf363a190687a679b8df5cb.webp"
      }
     ],
     "A": [
      {
-      "n": "Gundam Mk-IV",
-      "t": "SSR ATK",
-      "i": "12606706/60df89bd09f2510c1a73c9bc1a41ab60.webp"
-     },
-     {
-      "n": "X Astray",
-      "t": "SSR SUP",
-      "i": "12306088/2a34607c19f1c24196067b15dfb4cbcd.webp"
-     },
-     {
-      "n": "Gundam AGE-1 Spallow",
-      "t": "SSR SUP",
-      "i": "12353399/71b3e89e8cc96a2debf72ac6d6276dd5.webp"
-     },
-     {
-      "n": "Gundam AGE-2 Normal",
-      "t": "SSR DEF",
-      "i": "12353389/07dc36f4109158b27130c487dc007df4.webp"
-     },
-     {
-      "n": "Gundam AGE-2 Artimes",
-      "t": "SSR SUP",
-      "i": "12353384/167aa032bc74419f49bae2e3668614c8.webp"
-     },
-     {
-      "n": "Zeydra",
-      "t": "SSR ATK",
-      "i": "12353382/0ce7b7e3c07987daa9af2fd6aedc692a.webp"
-     },
-     {
-      "n": "Gouf Custom",
-      "t": "SSR ATK",
-      "i": "12391932/4b0a553670c5543c932c71d0d49ec464.webp"
-     },
-     {
-      "n": "Full Armor 0 Gundam",
-      "t": "SSR DEF",
-      "i": "12444067/50ac83c452b296d822ce70248cc6773b.webp"
-     },
-     {
-      "n": "Arios Gundam GNHW/M",
-      "t": "SSR SUP",
-      "i": "12444070/ae8cda715c7ea54df361192783ca8eb3.webp"
-     },
-     {
-      "n": "Regnant",
-      "t": "SSR SUP",
-      "i": "12444088/1ae13d130e5560700f431db2223c8ff7.webp"
-     },
-     {
       "n": "Arche Gundam",
       "t": "SSR ATK",
       "i": "12444093/6c0464fdc3530f490f6b9348d9e3e3d6.webp"
-     },
-     {
-      "n": "Gundam Sandrock Custom (EW)",
-      "t": "SSR ATK",
-      "i": "12444388/955597e985e60177974150138ee2a79d.webp"
-     },
-     {
-      "n": "Tallgeese III",
-      "t": "SSR DEF",
-      "i": "12444386/3bd4b49ffe067bcb049f8a5c99857da5.webp"
-     },
-     {
-      "n": "Gundam Heavyarms Custom (EW)",
-      "t": "SSR SUP",
-      "i": "12444387/db09acef27222b177571c283690cd159.webp"
-     },
-     {
-      "n": "Narrative Gundam B-Packs",
-      "t": "SSR SUP",
-      "i": "12530678/88a62c9594cf9d87d797f611500126a2.webp"
-     },
-     {
-      "n": "Gromlin",
-      "t": "SSR ATK",
-      "i": "12530894/0c53ae71d539d5262ce103721252feb1.webp"
-     },
-     {
-      "n": "Gundam Ashtaron Hermit Crab",
-      "t": "SSR DEF",
-      "i": "12254694/19a5b6a32bf1559da6026e9f3fd32a62.webp"
-     },
-     {
-      "n": "Strike Noir Gundam",
-      "t": "SSR ATK",
-      "i": "12654795/a4f07cf98eaa9132bb27abb195fce5f7.webp"
      },
      {
       "n": "Stargazer",
@@ -3158,44 +3265,79 @@
       "i": "12654792/81b955d1241066f5b8853c5f013fee8e.webp"
      },
      {
+      "n": "Strike Noir Gundam",
+      "t": "SSR ATK",
+      "i": "12654795/a4f07cf98eaa9132bb27abb195fce5f7.webp"
+     },
+     {
+      "n": "Gundam Mk-IV",
+      "t": "SSR ATK",
+      "i": "12606706/60df89bd09f2510c1a73c9bc1a41ab60.webp"
+     },
+     {
+      "n": "Gromlin",
+      "t": "SSR ATK",
+      "i": "12530894/0c53ae71d539d5262ce103721252feb1.webp"
+     },
+     {
+      "n": "Narrative Gundam B-Packs",
+      "t": "SSR SUP",
+      "i": "12530678/88a62c9594cf9d87d797f611500126a2.webp"
+     },
+     {
+      "n": "Gundam Heavyarms Custom (EW)",
+      "t": "SSR SUP",
+      "i": "12444387/db09acef27222b177571c283690cd159.webp"
+     },
+     {
+      "n": "Tallgeese III",
+      "t": "SSR DEF",
+      "i": "12444386/3bd4b49ffe067bcb049f8a5c99857da5.webp"
+     },
+     {
+      "n": "Gundam Sandrock Custom (EW)",
+      "t": "SSR ATK",
+      "i": "12444388/955597e985e60177974150138ee2a79d.webp"
+     },
+     {
       "n": "Gundam F90 (A.D.S. Mixed Equipment)",
       "t": "SSR ATK",
       "i": "12707452/9f1eee4d3ee3c5219f69c55315257ba6.webp"
      },
      {
-      "n": "Gundam F90II I-Type",
+      "n": "Regnant",
+      "t": "SSR SUP",
+      "i": "12444088/1ae13d130e5560700f431db2223c8ff7.webp"
+     },
+     {
+      "n": "Arios Gundam GNHW/M",
+      "t": "SSR SUP",
+      "i": "12444070/ae8cda715c7ea54df361192783ca8eb3.webp"
+     },
+     {
+      "n": "Full Armor 0 Gundam",
       "t": "SSR DEF",
-      "i": "12707453/15c3138d479b7a453b60dba529c9b601.webp"
+      "i": "12444067/50ac83c452b296d822ce70248cc6773b.webp"
      },
      {
-      "n": "Gundam F90II L-Type",
+      "n": "Gouf Custom",
       "t": "SSR ATK",
-      "i": "12707451/9d43ff2cfa2a9d17b7621ba7ebed0385.webp"
+      "i": "12391932/4b0a553670c5543c932c71d0d49ec464.webp"
      },
      {
-      "n": "Granzam",
+      "n": "Zeydra",
       "t": "SSR ATK",
-      "i": "12707454/deb78a983018f24aea9ba335fd813b70.webp"
+      "i": "12353382/0ce7b7e3c07987daa9af2fd6aedc692a.webp"
      },
      {
-      "n": "Full Armor Knight Gundam (Two Sacred Treasures)",
-      "t": "SD SSR SUP",
-      "i": "12875958/9f2b97dea642b4b79cf5cc7d3bd0b67c.webp"
+      "n": "Gundam AGE-2 Artimes",
+      "t": "SSR SUP",
+      "i": "12353384/167aa032bc74419f49bae2e3668614c8.webp"
      },
      {
-      "n": "Giant Psycho Golem",
-      "t": "SD SSR ATK",
-      "i": "12877477/ddd1544b6653a5aeb354157d42d366db.webp"
-     },
-     {
-      "n": "Geodante",
-      "t": "SD SSR DEF",
-      "i": "12892180/1cd4bdbb8381d4bf478179f80a451f5b.webp"
-     },
-     {
-      "n": "Black Sephar Raziel",
+      "n": "Gundam AGE-2 Normal",
       "t": "SSR DEF",
-      "i": "13011296/4a139b9457aeb4e946de62697cd1cf13.webp"
+      "i": "12353389/07dc36f4109158b27130c487dc007df4.webp"
      },
      {
       "n": "GN-X II Sword",
@@ -3203,19 +3345,24 @@
       "i": "13011411/8bd9d6e5f95fc353410070a2d976fae7.webp"
      },
      {
-      "n": "Zanneck",
-      "t": "SSR SUP",
-      "i": "13046414/5b5b7f9ed5379d3bcb1c73704b3dde6d.webp"
+      "n": "G-Self Reflector Pack",
+      "t": "",
+      "i": "13439363/54c463cc0cc7730f65cb24cbebf5e71c.webp"
      },
      {
-      "n": "Gundam L.O. Booster",
+      "n": "G-Self Tricky Pack",
       "t": "",
-      "i": "13220674/886e8426ca571f83da9483893f6a23fd.webp"
+      "i": "13439360/d5107b0b3e333dbb71a16c2108547be4.webp"
      },
      {
-      "n": "Gundam Griepe",
+      "n": "G-Arcane Full Dress",
       "t": "",
-      "i": "13220668/1f09db7239d7719b62043ddbb5b18ef9.webp"
+      "i": "13439349/3b2168106092c0fb6d491cf0e6e827b2.webp"
+     },
+     {
+      "n": "G-Lucifer",
+      "t": "",
+      "i": "13439346/0e98b0a12ce3b19eac89490663c83b99.webp"
      },
      {
       "n": "Travis Kirkland's ZII",
@@ -3223,9 +3370,64 @@
       "i": "13326911/ed7d4a79ed6a20b5f88b926e7b44ac78.webp"
      },
      {
-      "n": "Sazabi",
+      "n": "Gundam Griepe",
+      "t": "",
+      "i": "13220668/1f09db7239d7719b62043ddbb5b18ef9.webp"
+     },
+     {
+      "n": "Gundam L.O. Booster",
+      "t": "",
+      "i": "13220674/886e8426ca571f83da9483893f6a23fd.webp"
+     },
+     {
+      "n": "Zanneck",
       "t": "SSR SUP",
-      "i": "11511361/dabb07e9d696b9056cee12626f43e34c.png"
+      "i": "13046414/5b5b7f9ed5379d3bcb1c73704b3dde6d.webp"
+     },
+     {
+      "n": "Gundam AGE-1 Spallow",
+      "t": "SSR SUP",
+      "i": "12353399/71b3e89e8cc96a2debf72ac6d6276dd5.webp"
+     },
+     {
+      "n": "Black Sephar Raziel",
+      "t": "SSR DEF",
+      "i": "13011296/4a139b9457aeb4e946de62697cd1cf13.webp"
+     },
+     {
+      "n": "Geodante",
+      "t": "SD SSR DEF",
+      "i": "12892180/1cd4bdbb8381d4bf478179f80a451f5b.webp"
+     },
+     {
+      "n": "Giant Psycho Golem",
+      "t": "SD SSR ATK",
+      "i": "12877477/ddd1544b6653a5aeb354157d42d366db.webp"
+     },
+     {
+      "n": "Full Armor Knight Gundam (Two Sacred Treasures)",
+      "t": "SD SSR SUP",
+      "i": "12875958/9f2b97dea642b4b79cf5cc7d3bd0b67c.webp"
+     },
+     {
+      "n": "Granzam",
+      "t": "SSR ATK",
+      "i": "12707454/deb78a983018f24aea9ba335fd813b70.webp"
+     },
+     {
+      "n": "Gundam F90II L-Type",
+      "t": "SSR ATK",
+      "i": "12707451/9d43ff2cfa2a9d17b7621ba7ebed0385.webp"
+     },
+     {
+      "n": "Gundam F90II I-Type",
+      "t": "SSR DEF",
+      "i": "12707453/15c3138d479b7a453b60dba529c9b601.webp"
+     },
+     {
+      "n": "Destroy Gundam",
+      "t": "SUP",
+      "i": "11511543/3899e06ae83dc3b791a6442cdba67cad.png"
      },
      {
       "n": "Gundam Lfrith Thorn",
@@ -3288,14 +3490,29 @@
       "i": "11295330/8480a8940a4675b9ab7ea2f31a760b09.png"
      },
      {
+      "n": "Sazabi",
+      "t": "SSR SUP",
+      "i": "11511361/dabb07e9d696b9056cee12626f43e34c.png"
+     },
+     {
       "n": "Gundam X Divider",
       "t": "DEF",
       "i": "11274279/17068e8a68239646c517f08860b7bdfd.png"
      },
      {
-      "n": "Neue Ziel",
+      "n": "Reginlaze Julia (Ground Combat)",
       "t": "SSR DEF",
-      "i": "11847489/788bd9bdd287eb24d9bd308f8544f06a.webp"
+      "i": "11933529/235252c96c04bf0327d90fa89e8890d1.webp"
+     },
+     {
+      "n": "X Astray",
+      "t": "SSR SUP",
+      "i": "12306088/2a34607c19f1c24196067b15dfb4cbcd.webp"
+     },
+     {
+      "n": "Gundam Ashtaron Hermit Crab",
+      "t": "SSR DEF",
+      "i": "12254694/19a5b6a32bf1559da6026e9f3fd32a62.webp"
      },
      {
       "n": "Gundam Pharact (Season 2)",
@@ -3323,9 +3540,9 @@
       "i": "11932320/9d97340d30cda112cada62fc6c28bec7.webp"
      },
      {
-      "n": "Reginlaze Julia (Ground Combat)",
-      "t": "SSR DEF",
-      "i": "11933529/235252c96c04bf0327d90fa89e8890d1.webp"
+      "n": "Full Armor Gundam (Thunderbolt)",
+      "t": "SSR SUP",
+      "i": "12579795/c7edfc4b86523b0d3c934f6d4e86ace7.webp"
      },
      {
       "n": "Gundam GP04",
@@ -3333,9 +3550,9 @@
       "i": "11847490/35f29f1b158a55d2ee1d028f97770d89.webp"
      },
      {
-      "n": "Destroy Gundam",
-      "t": "SUP",
-      "i": "11511543/3899e06ae83dc3b791a6442cdba67cad.png"
+      "n": "Neue Ziel",
+      "t": "SSR DEF",
+      "i": "11847489/788bd9bdd287eb24d9bd308f8544f06a.webp"
      },
      {
       "n": "Sinanju",
@@ -3353,19 +3570,14 @@
       "i": "11783811/26244f7d8da379281d71bd17a212a794.webp"
      },
      {
-      "n": "Full Armor Gundam (Thunderbolt)",
-      "t": "SSR SUP",
-      "i": "12579795/c7edfc4b86523b0d3c934f6d4e86ace7.webp"
+      "n": "Enhanced ZZ Gundam",
+      "t": "SR ATK",
+      "i": "12037097/95a1189c8b9cf641cce5223a126039ef.webp"
      },
      {
       "n": "Shining Gundam",
       "t": "SR ATK",
       "i": "11357996/4b0c1b6316e0e2b09aaf9a19e4d311e6.jpeg"
-     },
-     {
-      "n": "Enhanced ZZ Gundam",
-      "t": "SR ATK",
-      "i": "12037097/95a1189c8b9cf641cce5223a126039ef.webp"
      },
      {
       "n": "ZZ Gundam",
@@ -3380,9 +3592,14 @@
     ],
     "B": [
      {
-      "n": "Gundam Dantalion (T-Booster)",
-      "t": "SUP",
-      "i": "11783810/1b61c2ebf4383cc6eadc8706588b9fb2.webp"
+      "n": "Banshee (Destroy Mode)",
+      "t": "ATK",
+      "i": "11817045/b770c289751ce7970f76e8c1a866acef.webp"
+     },
+     {
+      "n": "Gaeon",
+      "t": "",
+      "i": "13439394/bbf0f1df4fa29bf25152254b45ea1498.webp"
      },
      {
       "n": "Gundam Burnlapius",
@@ -3455,14 +3672,14 @@
       "i": "11933731/38c9327a319020f9d078c64ece9db1fb.webp"
      },
      {
-      "n": "Banshee (Destroy Mode)",
-      "t": "ATK",
-      "i": "11817045/b770c289751ce7970f76e8c1a866acef.webp"
-     },
-     {
       "n": "Bertigo",
       "t": "SUP",
       "i": "11274278/3d3cdcd41bd446ee96e9d08e550c2ac7.png"
+     },
+     {
+      "n": "Gundam Dantalion (T-Booster)",
+      "t": "SUP",
+      "i": "11783810/1b61c2ebf4383cc6eadc8706588b9fb2.webp"
      },
      {
       "n": "α Azieru",
@@ -3698,7 +3915,7 @@
    "tab": "SP upgrade",
    "title": "Best units to SP upgrade",
    "url": "https://game8.jp/ggene-eternal/684033",
-   "updated": "Dec 23, 2026",
+   "updated": "Jan 1, 2027",
    "about": [
     "Which units to SP-upgrade first. Game8 ranks Attack, Support and Defense units in separate tables; here they share one tier list, Attack first in each tier. Use the type filter to see one role.",
     "Rarity tags are left off on this list because Game8 doesn't show them here."
@@ -3711,8 +3928,26 @@
     "For hard Eternal Road stages, focus on Attack units, since they deal the most damage. Defense units also gain survivability from their stat boosts, so the best approach is usually to SP-upgrade the units you can't clear Eternal Road without."
    ],
    "new": [
-    "Strike Gundam",
-    "Aegis Gundam"
+    "G-Self Perfect Pack",
+    "Yggdrasill",
+    "G-Self High Torque Pack",
+    "G-Self Atmospheric Pack",
+    "Heine Westenfluss's Destiny Gundam",
+    "Gaeon",
+    "G-Self Space Pack",
+    "G-Self Assault Pack",
+    "Trinity",
+    "G-Rach",
+    "G-Self Tricky Pack",
+    "G-Arcane Full Dress",
+    "Montero",
+    "Kerbes's Zansgatt",
+    "Dharma",
+    "Kabakali",
+    "G-Self Reflector Pack",
+    "G-Lucifer",
+    "Gaitrash",
+    "Mask's Mack Knife"
    ],
    "groups": {
     "ATK": {
@@ -3768,6 +4003,11 @@
        "i": "13103736/b4cd82fdd488eb21d9b8cbcc0d5962b0.webp"
       },
       {
+       "n": "G-Self Perfect Pack",
+       "t": "",
+       "i": "13439527/a80e8bf74211ab13fffa63ce58ff65a6.webp"
+      },
+      {
        "n": "Freedom Gundam",
        "t": "SR",
        "i": "11294917/b4ed8f9f0cf03839804c6309f7699164.jpeg"
@@ -3775,74 +4015,24 @@
      ],
      "SS": [
       {
-       "n": "Psycho Zaku",
-       "t": "",
-       "i": "12579328/fce95768d4e3bffffaf5da2680aaf69c.webp"
-      },
-      {
-       "n": "Byarlant Custom Unit 2",
-       "t": "",
-       "i": "11817040/2f2ca28c0a54bc0e5a2b8514a39591bf.webp"
-      },
-      {
-       "n": "Neo Zeong",
-       "t": "",
-       "i": "11817035/99a092bb4122429b47740ea78131d895.webp"
-      },
-      {
-       "n": "Gundam GP03",
-       "t": "",
-       "i": "11847488/f9f87f4aafdc2a3de6b22572760582f4.webp"
-      },
-      {
-       "n": "Gundam Barbatos Lupus Rex",
-       "t": "",
-       "i": "11932478/4142b1d37041c0b2be2d670a0bed2ca2.webp"
-      },
-      {
-       "n": "Gundam Virsago Chest Break",
-       "t": "",
-       "i": "12254693/257c2b4d0a12ede2e80be5905324f903.webp"
-      },
-      {
-       "n": "Reborns Gundam",
-       "t": "",
-       "i": "12444084/f005d46ce975390b748540e78367a7dd.webp"
-      },
-      {
-       "n": "Altron Gundam (EW)",
-       "t": "",
-       "i": "12444389/7dcf79a36e1ebc1b5c65b26b3035e1f9.webp"
-      },
-      {
-       "n": "Gundam Deathscythe Hell (EW)",
-       "t": "",
-       "i": "12444395/e1ff58b7646ce429a00f61becd59f856.webp"
-      },
-      {
        "n": "Narrative Gundam A-Packs",
        "t": "",
        "i": "12530677/2dfe269a382e064dae8c1a49b6f7488f.webp"
       },
       {
-       "n": "Guncannon Aqua",
+       "n": "Yggdrasill",
        "t": "",
-       "i": "12565176/3f722f83bdf4962aa54b4ab48f495467.webp"
+       "i": "13439386/5b0a5914536d1bfd9f0a620ffd07ff14.webp"
       },
       {
-       "n": "Granzam",
+       "n": "G-Self High Torque Pack",
        "t": "",
-       "i": "12707454/deb78a983018f24aea9ba335fd813b70.webp"
+       "i": "13439353/cbce6099b7caf0923cdef36cbd0479e9.webp"
       },
       {
-       "n": "Full Armor Gundam",
+       "n": "V2 Gundam",
        "t": "",
-       "i": "12766960/7b67728d7faa92cf43a5f010d264b18d.webp"
-      },
-      {
-       "n": "Fighter ZZ Gundam",
-       "t": "SD",
-       "i": "12892209/65fb896ea7a3fd341df5ea7b058a4b7e.webp"
+       "i": "13046413/12574985cd4fa796468071e636ef057f.webp"
       },
       {
        "n": "Netix",
@@ -3850,9 +4040,69 @@
        "i": "12926957/e735321a57df5713d2cc18521feb7c25.webp"
       },
       {
-       "n": "V2 Gundam",
+       "n": "Fighter ZZ Gundam",
+       "t": "SD",
+       "i": "12892209/65fb896ea7a3fd341df5ea7b058a4b7e.webp"
+      },
+      {
+       "n": "Full Armor Gundam",
        "t": "",
-       "i": "13046413/12574985cd4fa796468071e636ef057f.webp"
+       "i": "12766960/7b67728d7faa92cf43a5f010d264b18d.webp"
+      },
+      {
+       "n": "Granzam",
+       "t": "",
+       "i": "12707454/deb78a983018f24aea9ba335fd813b70.webp"
+      },
+      {
+       "n": "Guncannon Aqua",
+       "t": "",
+       "i": "12565176/3f722f83bdf4962aa54b4ab48f495467.webp"
+      },
+      {
+       "n": "Psycho Zaku",
+       "t": "",
+       "i": "12579328/fce95768d4e3bffffaf5da2680aaf69c.webp"
+      },
+      {
+       "n": "Gundam Deathscythe Hell (EW)",
+       "t": "",
+       "i": "12444395/e1ff58b7646ce429a00f61becd59f856.webp"
+      },
+      {
+       "n": "Altron Gundam (EW)",
+       "t": "",
+       "i": "12444389/7dcf79a36e1ebc1b5c65b26b3035e1f9.webp"
+      },
+      {
+       "n": "Reborns Gundam",
+       "t": "",
+       "i": "12444084/f005d46ce975390b748540e78367a7dd.webp"
+      },
+      {
+       "n": "Gundam Virsago Chest Break",
+       "t": "",
+       "i": "12254693/257c2b4d0a12ede2e80be5905324f903.webp"
+      },
+      {
+       "n": "Gundam Barbatos Lupus Rex",
+       "t": "",
+       "i": "11932478/4142b1d37041c0b2be2d670a0bed2ca2.webp"
+      },
+      {
+       "n": "Gundam GP03",
+       "t": "",
+       "i": "11847488/f9f87f4aafdc2a3de6b22572760582f4.webp"
+      },
+      {
+       "n": "Neo Zeong",
+       "t": "",
+       "i": "11817035/99a092bb4122429b47740ea78131d895.webp"
+      },
+      {
+       "n": "Byarlant Custom Unit 2",
+       "t": "",
+       "i": "11817040/2f2ca28c0a54bc0e5a2b8514a39591bf.webp"
       }
      ],
      "S": [
@@ -3925,6 +4175,11 @@
        "n": "Strike Gundam",
        "t": "",
        "i": "13408758/4367009475816becd4631a66fe8f2396.webp"
+      },
+      {
+       "n": "G-Self Atmospheric Pack",
+       "t": "",
+       "i": "13439338/85309e030076ebfdd952fd8ca7dede9d.webp"
       }
      ],
      "A": [
@@ -3932,6 +4187,11 @@
        "n": "Big Rang",
        "t": "",
        "i": "12214505/2462e6698a04a9ff2903811491241914.webp"
+      },
+      {
+       "n": "Heine Westenfluss's Destiny Gundam",
+       "t": "",
+       "i": "13438360/aed82b853b5b53907021e6b90b65b59d.webp"
       },
       {
        "n": "Pale Rider (Ground Heavy Equipment Type)",
@@ -4071,9 +4331,19 @@
      ],
      "B": [
       {
-       "n": "Gundam Bael",
+       "n": "Hashmal",
        "t": "",
-       "i": "11933731/38c9327a319020f9d078c64ece9db1fb.webp"
+       "i": "11932760/de06ff20529243f1e5de4b32abb2dacf.webp"
+      },
+      {
+       "n": "Gaeon",
+       "t": "",
+       "i": "13439394/bbf0f1df4fa29bf25152254b45ea1498.webp"
+      },
+      {
+       "n": "G-Self Space Pack",
+       "t": "",
+       "i": "13439331/9d45c7945f2ec1d16c46aab3ea5338a9.webp"
       },
       {
        "n": "Gelgoog Ground Type (Visch Donahue)",
@@ -4121,14 +4391,14 @@
        "i": "12162404/785c2e17af8bc6e9803447b07bcfc8b2.webp"
       },
       {
-       "n": "Hashmal",
-       "t": "",
-       "i": "11932760/de06ff20529243f1e5de4b32abb2dacf.webp"
-      },
-      {
        "n": "GQuuuuuuX (Omega Psycommu Active)",
        "t": "",
        "i": "11264896/ed6d29260b82643d0d7e208bb01ba5de.jpeg"
+      },
+      {
+       "n": "Gundam Bael",
+       "t": "",
+       "i": "11933731/38c9327a319020f9d078c64ece9db1fb.webp"
       },
       {
        "n": "Gundam Barbatos Lupus",
@@ -4392,6 +4662,11 @@
        "n": "00 Raiser",
        "t": "",
        "i": "12447284/12203a188bf293a2d031757d1922fadf.webp"
+      },
+      {
+       "n": "G-Self Assault Pack",
+       "t": "",
+       "i": "13439368/f9eded90ce38b15b41aa3cad5ef3f2fb.webp"
       }
      ],
      "S": [
@@ -4399,6 +4674,11 @@
        "n": "Messer Type-F Naked (Commander)",
        "t": "",
        "i": "12041903/e531e1115a6e45cf3ce9e0906912ae23.webp"
+      },
+      {
+       "n": "Trinity",
+       "t": "",
+       "i": "13439376/5cffe99f7ead7bbdc5a4b7af7cf78d4a.webp"
       },
       {
        "n": "Annerose Rosenheim's Quin Mantha",
@@ -4501,6 +4781,11 @@
        "n": "Chronos",
        "t": "",
        "i": "12353380/11020836bade2fcc2614b62e8dafa05f.webp"
+      },
+      {
+       "n": "G-Rach",
+       "t": "",
+       "i": "13439391/fdd51b500ca0aa96343d35c6a382bdad.webp"
       },
       {
        "n": "Vincent Gleissner's Pale Rider",
@@ -4610,9 +4895,29 @@
      ],
      "B": [
       {
-       "n": "Arios Gundam GNHW/M",
+       "n": "FAZZ",
        "t": "",
-       "i": "12444070/ae8cda715c7ea54df361192783ca8eb3.webp"
+       "i": "12494718/aead646b66990184739aa7c935fc131c.webp"
+      },
+      {
+       "n": "G-Self Tricky Pack",
+       "t": "",
+       "i": "13439360/d5107b0b3e333dbb71a16c2108547be4.webp"
+      },
+      {
+       "n": "G-Arcane Full Dress",
+       "t": "",
+       "i": "13439349/3b2168106092c0fb6d491cf0e6e827b2.webp"
+      },
+      {
+       "n": "Montero",
+       "t": "",
+       "i": "13439340/c69b9a97c75a4fc269d1d9b12c364271.webp"
+      },
+      {
+       "n": "Kerbes's Zansgatt",
+       "t": "",
+       "i": "13438355/43af7fbde1f3e6471d8cc64e36d3a263.webp"
       },
       {
        "n": "Gundam Aesculapius (PX Mode)",
@@ -4650,9 +4955,9 @@
        "i": "12494719/eb873db5259d1525e91889ef1ecfb8f6.webp"
       },
       {
-       "n": "FAZZ",
+       "n": "Rising Freedom Gundam",
        "t": "",
-       "i": "12494718/aead646b66990184739aa7c935fc131c.webp"
+       "i": "11264860/75bc75fe7a974674073341e09342f9a7.jpeg"
       },
       {
        "n": "Gundam Heavyarms Custom (EW)",
@@ -4660,9 +4965,9 @@
        "i": "12444387/db09acef27222b177571c283690cd159.webp"
       },
       {
-       "n": "Rising Freedom Gundam",
+       "n": "Arios Gundam GNHW/M",
        "t": "",
-       "i": "11264860/75bc75fe7a974674073341e09342f9a7.jpeg"
+       "i": "12444070/ae8cda715c7ea54df361192783ca8eb3.webp"
       },
       {
        "n": "G-Xiphos",
@@ -4893,6 +5198,16 @@
        "n": "Destiny Impulse R",
        "t": "",
        "i": "13283492/15904d98c385c47b20930bc787826e7e.webp"
+      },
+      {
+       "n": "Dharma",
+       "t": "",
+       "i": "13439380/accf96965833f5c24c14b569309455fd.webp"
+      },
+      {
+       "n": "Kabakali",
+       "t": "",
+       "i": "13439384/3ff4e9bc3813a3d53dbcd375cf344efd.webp"
       }
      ],
      "A": [
@@ -4984,9 +5299,29 @@
      ],
      "B": [
       {
-       "n": "Gaia Gundam (Andrew Waltfeld)",
+       "n": "Farsia",
        "t": "",
-       "i": "12161890/42a9ee7fc519e302e08cb2c59a9d3986.webp"
+       "i": "12352735/1c423c2ec9b047cda07d92b1a4c948b5.webp"
+      },
+      {
+       "n": "G-Self Reflector Pack",
+       "t": "",
+       "i": "13439363/54c463cc0cc7730f65cb24cbebf5e71c.webp"
+      },
+      {
+       "n": "G-Lucifer",
+       "t": "",
+       "i": "13439346/0e98b0a12ce3b19eac89490663c83b99.webp"
+      },
+      {
+       "n": "Gaitrash",
+       "t": "",
+       "i": "13438359/4873d831978892f14cb422bce403f285.webp"
+      },
+      {
+       "n": "Mask's Mack Knife",
+       "t": "",
+       "i": "13438352/527b641c2695f2e8360abdd270522e50.webp"
       },
       {
        "n": "Aegis Gundam",
@@ -5039,9 +5374,9 @@
        "i": "12353389/07dc36f4109158b27130c487dc007df4.webp"
       },
       {
-       "n": "Farsia",
+       "n": "Haro",
        "t": "",
-       "i": "12352735/1c423c2ec9b047cda07d92b1a4c948b5.webp"
+       "i": "11264890/007d3bbcb0ce8f123fdb175349a10121.jpeg"
       },
       {
        "n": "Clowda (Lancelot Dawell)",
@@ -5049,9 +5384,9 @@
        "i": "12254393/d6b79474c01ce803724cd36a1cb40355.webp"
       },
       {
-       "n": "Haro",
+       "n": "Gaia Gundam (Andrew Waltfeld)",
        "t": "",
-       "i": "11264890/007d3bbcb0ce8f123fdb175349a10121.jpeg"
+       "i": "12161890/42a9ee7fc519e302e08cb2c59a9d3986.webp"
       },
       {
        "n": "Gundam Lfrith Thorn (with Gundvolva)",
@@ -5159,7 +5494,7 @@
    "tab": "SSP upgrade",
    "title": "Best units to SSP upgrade",
    "url": "https://game8.jp/ggene-eternal/750190",
-   "updated": "Dec 23, 2026",
+   "updated": "Jan 1, 2027",
    "about": [
     "Which units to SSP-upgrade first. Game8 ranks Attack, Support and Defense units in separate tables; here they share one tier list, Attack first in each tier. Use the type filter to see one role.",
     "Game8 doesn't label the three tables. Each was matched to a role by the role tags of the units inside it."
@@ -5174,8 +5509,26 @@
     "Support units that reach range 6 after SSP upgrading are also good picks. They can debuff without taking counterattacks, so you can spend the SP normally used for Range Boost on firepower or accuracy. No current UR unit has a range-6 weapon apart from character or tension conditions, so if you already have strong attack units, support units are good SSP candidates too."
    ],
    "new": [
-    "Strike Gundam",
-    "Aegis Gundam"
+    "G-Self High Torque Pack",
+    "Yggdrasill",
+    "G-Self Perfect Pack",
+    "G-Self Atmospheric Pack",
+    "Heine Westenfluss's Destiny Gundam",
+    "Gaeon",
+    "G-Self Space Pack",
+    "G-Arcane Full Dress",
+    "G-Self Assault Pack",
+    "Trinity",
+    "G-Rach",
+    "G-Self Tricky Pack",
+    "Kerbes's Zansgatt",
+    "Montero",
+    "Dharma",
+    "Kabakali",
+    "G-Self Reflector Pack",
+    "G-Lucifer",
+    "Gaitrash",
+    "Mask's Mack Knife"
    ],
    "groups": {
     "ATK": {
@@ -5251,6 +5604,16 @@
        "n": "V2 Assault-Buster Gundam",
        "t": "SSR ATK",
        "i": "13047149/7b2d666dffed32bb27c857983dccdbb9.webp"
+      },
+      {
+       "n": "G-Self High Torque Pack",
+       "t": "",
+       "i": "13439353/cbce6099b7caf0923cdef36cbd0479e9.webp"
+      },
+      {
+       "n": "Yggdrasill",
+       "t": "",
+       "i": "13439386/5b0a5914536d1bfd9f0a620ffd07ff14.webp"
       }
      ],
      "S": [
@@ -5258,6 +5621,11 @@
        "n": "Gundam Deathscythe Hell (EW)",
        "t": "SSR ATK",
        "i": "12444395/e1ff58b7646ce429a00f61becd59f856.webp"
+      },
+      {
+       "n": "G-Self Perfect Pack",
+       "t": "",
+       "i": "13439527/a80e8bf74211ab13fffa63ce58ff65a6.webp"
       },
       {
        "n": "Pale Rider (Ground Heavy Equipment Type)",
@@ -5347,9 +5715,19 @@
      ],
      "A": [
       {
-       "n": "Hyperion Gundam",
+       "n": "Gundam Astray Blue Frame Second G Sniper Pack",
        "t": "SSR ATK",
-       "i": "12306093/8dae1da1af7fc393bf253e056c3f4adf.webp"
+       "i": "12305528/659952cbf9aece4bd338184130dc8ab8.webp"
+      },
+      {
+       "n": "G-Self Atmospheric Pack",
+       "t": "",
+       "i": "13439338/85309e030076ebfdd952fd8ca7dede9d.webp"
+      },
+      {
+       "n": "Heine Westenfluss's Destiny Gundam",
+       "t": "",
+       "i": "13438360/aed82b853b5b53907021e6b90b65b59d.webp"
       },
       {
        "n": "Strike Gundam",
@@ -5407,14 +5785,14 @@
        "i": "12444094/083b2290053602bb1013d85cc67c9df5.webp"
       },
       {
-       "n": "Gundam Astray Blue Frame Second G Sniper Pack",
-       "t": "SSR ATK",
-       "i": "12305528/659952cbf9aece4bd338184130dc8ab8.webp"
-      },
-      {
        "n": "S Gundam",
        "t": "",
        "i": "11264885/66049af3a947576f12d28c43416b49f2.jpeg"
+      },
+      {
+       "n": "Hyperion Gundam",
+       "t": "SSR ATK",
+       "i": "12306093/8dae1da1af7fc393bf253e056c3f4adf.webp"
       },
       {
        "n": "Gundam Schwarzette",
@@ -5616,9 +5994,19 @@
      ],
      "C": [
       {
-       "n": "Gundam AGE-1 Titus",
+       "n": "Defarth",
        "t": "SSR ATK",
-       "i": "12353395/2e823b986e0a9074aec9ccfcd630e3b4.webp"
+       "i": "12353376/d410b2d05d3cf1bb12858b7a8730be0a.webp"
+      },
+      {
+       "n": "Gaeon",
+       "t": "",
+       "i": "13439394/bbf0f1df4fa29bf25152254b45ea1498.webp"
+      },
+      {
+       "n": "G-Self Space Pack",
+       "t": "",
+       "i": "13439331/9d45c7945f2ec1d16c46aab3ea5338a9.webp"
       },
       {
        "n": "Travis Kirkland's ZII",
@@ -5686,14 +6074,14 @@
        "i": "12391165/6de12b499eff51ccc0357cfd94acbd84.webp"
       },
       {
-       "n": "Defarth",
-       "t": "SSR ATK",
-       "i": "12353376/d410b2d05d3cf1bb12858b7a8730be0a.webp"
-      },
-      {
        "n": "GQuuuuuuX (Omega Psycommu Active)",
        "t": "",
        "i": "11264896/ed6d29260b82643d0d7e208bb01ba5de.jpeg"
+      },
+      {
+       "n": "Gundam AGE-1 Titus",
+       "t": "SSR ATK",
+       "i": "12353395/2e823b986e0a9074aec9ccfcd630e3b4.webp"
       },
       {
        "n": "G-Falcon Leopard",
@@ -5840,13 +6228,33 @@
        "n": "Annerose Rosenheim's Quin Mantha",
        "t": "",
        "i": "13326910/1cbf9e758edec8e541b5737cb0e9b6a6.webp"
+      },
+      {
+       "n": "G-Arcane Full Dress",
+       "t": "",
+       "i": "13439349/3b2168106092c0fb6d491cf0e6e827b2.webp"
+      },
+      {
+       "n": "G-Self Assault Pack",
+       "t": "",
+       "i": "13439368/f9eded90ce38b15b41aa3cad5ef3f2fb.webp"
+      },
+      {
+       "n": "Trinity",
+       "t": "",
+       "i": "13439376/5cffe99f7ead7bbdc5a4b7af7cf78d4a.webp"
       }
      ],
      "S": [
       {
-       "n": "Gundam Heavyarms Custom (EW)",
+       "n": "Char's Zaku II (The Origin)",
        "t": "SSR SUP",
-       "i": "12444387/db09acef27222b177571c283690cd159.webp"
+       "i": "12494972/71de0d7d3a62600c4420e4c57ead909c.webp"
+      },
+      {
+       "n": "G-Rach",
+       "t": "",
+       "i": "13439391/fdd51b500ca0aa96343d35c6a382bdad.webp"
       },
       {
        "n": "Vincent Gleissner's Pale Rider",
@@ -5919,14 +6327,14 @@
        "i": "12494920/6349fde381554215c437d3f07d037251.webp"
       },
       {
-       "n": "Char's Zaku II (The Origin)",
-       "t": "SSR SUP",
-       "i": "12494972/71de0d7d3a62600c4420e4c57ead909c.webp"
-      },
-      {
        "n": "Beargguy",
        "t": "",
        "i": "11264884/8814aef40ccbf1ddcd371eb4b5b6e751.jpeg"
+      },
+      {
+       "n": "Gundam Heavyarms Custom (EW)",
+       "t": "SSR SUP",
+       "i": "12444387/db09acef27222b177571c283690cd159.webp"
       },
       {
        "n": "Gaddes",
@@ -6001,9 +6409,19 @@
      ],
      "A": [
       {
-       "n": "Hildolfr",
+       "n": "Gundam AGE-1 Spallow",
        "t": "SSR SUP",
-       "i": "12214475/9c8dc37f4a1d3168aed0c1426aaf5306.webp"
+       "i": "12353399/71b3e89e8cc96a2debf72ac6d6276dd5.webp"
+      },
+      {
+       "n": "G-Self Tricky Pack",
+       "t": "",
+       "i": "13439360/d5107b0b3e333dbb71a16c2108547be4.webp"
+      },
+      {
+       "n": "Kerbes's Zansgatt",
+       "t": "",
+       "i": "13438355/43af7fbde1f3e6471d8cc64e36d3a263.webp"
       },
       {
        "n": "Hydra Gundam",
@@ -6061,14 +6479,14 @@
        "i": "12444070/ae8cda715c7ea54df361192783ca8eb3.webp"
       },
       {
-       "n": "Gundam AGE-1 Spallow",
-       "t": "SSR SUP",
-       "i": "12353399/71b3e89e8cc96a2debf72ac6d6276dd5.webp"
-      },
-      {
        "n": "Bertigo",
        "t": "",
        "i": "11274278/3d3cdcd41bd446ee96e9d08e550c2ac7.png"
+      },
+      {
+       "n": "Hildolfr",
+       "t": "SSR SUP",
+       "i": "12214475/9c8dc37f4a1d3168aed0c1426aaf5306.webp"
       },
       {
        "n": "Michaelis (Season 2)",
@@ -6186,6 +6604,11 @@
        "n": "Perfect Zeong",
        "t": "SSR SUP",
        "i": "12766962/377eb5f0e8c400afaaa21a6fbd0e63a6.webp"
+      },
+      {
+       "n": "Montero",
+       "t": "",
+       "i": "13439340/c69b9a97c75a4fc269d1d9b12c364271.webp"
       }
      ],
      "C": [
@@ -6274,13 +6697,23 @@
        "n": "Gundam L.O. Booster",
        "t": "",
        "i": "13220674/886e8426ca571f83da9483893f6a23fd.webp"
+      },
+      {
+       "n": "Dharma",
+       "t": "",
+       "i": "13439380/accf96965833f5c24c14b569309455fd.webp"
       }
      ],
      "S": [
       {
-       "n": "Gaia Gundam (Andrew Waltfeld)",
+       "n": "Darilbalde (Season 2)",
+       "t": "SSR DEF",
+       "i": "12162410/42b612de8cd554d8bbafe3ca7fa3f5a0.webp"
+      },
+      {
+       "n": "Kabakali",
        "t": "",
-       "i": "12161890/42a9ee7fc519e302e08cb2c59a9d3986.webp"
+       "i": "13439384/3ff4e9bc3813a3d53dbcd375cf344efd.webp"
       },
       {
        "n": "Baund Doc",
@@ -6323,14 +6756,14 @@
        "i": "12162400/3914e85c7d3e91607e990cdeaed3a6f2.webp"
       },
       {
-       "n": "Darilbalde (Season 2)",
-       "t": "SSR DEF",
-       "i": "12162410/42b612de8cd554d8bbafe3ca7fa3f5a0.webp"
-      },
-      {
        "n": "GN Arms Type-E",
        "t": "",
        "i": "11271579/ebcb3c49a0736fd498735ff43ba07868.jpeg"
+      },
+      {
+       "n": "Gaia Gundam (Andrew Waltfeld)",
+       "t": "",
+       "i": "12161890/42a9ee7fc519e302e08cb2c59a9d3986.webp"
       },
       {
        "n": "Unicorn Gundam (Destroy Mode)",
@@ -6375,9 +6808,19 @@
      ],
      "A": [
       {
-       "n": "Full Armor 0 Gundam",
+       "n": "II Neo Zeong",
        "t": "SSR DEF",
-       "i": "12444067/50ac83c452b296d822ce70248cc6773b.webp"
+       "i": "12530675/fcfdc353c7acd92f19fbcf3f9fdd1e22.webp"
+      },
+      {
+       "n": "G-Self Reflector Pack",
+       "t": "",
+       "i": "13439363/54c463cc0cc7730f65cb24cbebf5e71c.webp"
+      },
+      {
+       "n": "G-Lucifer",
+       "t": "",
+       "i": "13439346/0e98b0a12ce3b19eac89490663c83b99.webp"
       },
       {
        "n": "Aegis Gundam",
@@ -6415,14 +6858,14 @@
        "i": "12707458/88158105be98f30421eb6d662a92963e.webp"
       },
       {
-       "n": "II Neo Zeong",
-       "t": "SSR DEF",
-       "i": "12530675/fcfdc353c7acd92f19fbcf3f9fdd1e22.webp"
-      },
-      {
        "n": "Gundam Mk-III",
        "t": "",
        "i": "11264859/d46ee915c2c1445039f9fdb0cd2d533f.jpeg"
+      },
+      {
+       "n": "Full Armor 0 Gundam",
+       "t": "SSR DEF",
+       "i": "12444067/50ac83c452b296d822ce70248cc6773b.webp"
       },
       {
        "n": "Gundam AGE-2 Normal",
@@ -6467,74 +6910,24 @@
      ],
      "B": [
       {
-       "n": "1.5 Gundam",
-       "t": "",
-       "i": "11264887/7c4273adf54de16910796b43b1f6e468.jpeg"
-      },
-      {
-       "n": "Knight Gundam",
-       "t": "SD",
-       "i": "11637563/04b8d22283706c662535112b3c43972f.webp"
-      },
-      {
-       "n": "Titania",
-       "t": "",
-       "i": "11740910/81ecb247acb8a98d17610b99885dd22f.webp"
-      },
-      {
-       "n": "Gundam Vual Juhana",
-       "t": "",
-       "i": "11783809/cf3ed38a21d5549a368bc0b166ed1b2c.webp"
-      },
-      {
-       "n": "Gundam Rose (Super Mode)",
-       "t": "",
-       "i": "11816445/d642e027dd59de68a1a56e0e077febb1.webp"
-      },
-      {
-       "n": "Gundam Maxter (Super Mode)",
-       "t": "",
-       "i": "11816442/b773a32955aa2f332ec27cd846d7b597.webp"
-      },
-      {
-       "n": "Neue Ziel",
-       "t": "SSR",
-       "i": "11847489/788bd9bdd287eb24d9bd308f8544f06a.webp"
-      },
-      {
-       "n": "XK",
-       "t": "SSR",
-       "i": "11933639/5023fbad728dc00639f92e6e72c06da3.webp"
-      },
-      {
-       "n": "Gundam Lfrith Thorn (with Gundvolva)",
-       "t": "",
-       "i": "12161885/24c333ece0309b262019c1d8d73801af.webp"
-      },
-      {
        "n": "Gaia Gundam (Andrew Waltfeld) [MA Mode]",
        "t": "",
        "i": "12174811/e91cc41440aae5eb149ee72c294b0e71.webp"
       },
       {
-       "n": "Clowda (Lancelot Dawell)",
-       "t": "SSR DEF",
-       "i": "12254393/d6b79474c01ce803724cd36a1cb40355.webp"
+       "n": "Gaitrash",
+       "t": "",
+       "i": "13438359/4873d831978892f14cb422bce403f285.webp"
       },
       {
-       "n": "Scorpio",
-       "t": "SSR DEF",
-       "i": "12445530/15a7b9504260d432806f9afb9ff306fc.webp"
+       "n": "Mask's Mack Knife",
+       "t": "",
+       "i": "13438352/527b641c2695f2e8360abdd270522e50.webp"
       },
       {
-       "n": "Stargazer",
+       "n": "Victory Gundam Hexa",
        "t": "SSR DEF",
-       "i": "12654792/81b955d1241066f5b8853c5f013fee8e.webp"
-      },
-      {
-       "n": "Gundam F90II I-Type",
-       "t": "SSR DEF",
-       "i": "12707453/15c3138d479b7a453b60dba529c9b601.webp"
+       "i": "13044870/942ea3b0cb504f513741434288d8e62b.webp"
       },
       {
        "n": "Black Sephar Raziel",
@@ -6542,9 +6935,69 @@
        "i": "13011296/4a139b9457aeb4e946de62697cd1cf13.webp"
       },
       {
-       "n": "Victory Gundam Hexa",
+       "n": "Gundam F90II I-Type",
        "t": "SSR DEF",
-       "i": "13044870/942ea3b0cb504f513741434288d8e62b.webp"
+       "i": "12707453/15c3138d479b7a453b60dba529c9b601.webp"
+      },
+      {
+       "n": "Stargazer",
+       "t": "SSR DEF",
+       "i": "12654792/81b955d1241066f5b8853c5f013fee8e.webp"
+      },
+      {
+       "n": "Scorpio",
+       "t": "SSR DEF",
+       "i": "12445530/15a7b9504260d432806f9afb9ff306fc.webp"
+      },
+      {
+       "n": "Clowda (Lancelot Dawell)",
+       "t": "SSR DEF",
+       "i": "12254393/d6b79474c01ce803724cd36a1cb40355.webp"
+      },
+      {
+       "n": "1.5 Gundam",
+       "t": "",
+       "i": "11264887/7c4273adf54de16910796b43b1f6e468.jpeg"
+      },
+      {
+       "n": "Gundam Lfrith Thorn (with Gundvolva)",
+       "t": "",
+       "i": "12161885/24c333ece0309b262019c1d8d73801af.webp"
+      },
+      {
+       "n": "XK",
+       "t": "SSR",
+       "i": "11933639/5023fbad728dc00639f92e6e72c06da3.webp"
+      },
+      {
+       "n": "Neue Ziel",
+       "t": "SSR",
+       "i": "11847489/788bd9bdd287eb24d9bd308f8544f06a.webp"
+      },
+      {
+       "n": "Gundam Maxter (Super Mode)",
+       "t": "",
+       "i": "11816442/b773a32955aa2f332ec27cd846d7b597.webp"
+      },
+      {
+       "n": "Gundam Rose (Super Mode)",
+       "t": "",
+       "i": "11816445/d642e027dd59de68a1a56e0e077febb1.webp"
+      },
+      {
+       "n": "Gundam Vual Juhana",
+       "t": "",
+       "i": "11783809/cf3ed38a21d5549a368bc0b166ed1b2c.webp"
+      },
+      {
+       "n": "Titania",
+       "t": "",
+       "i": "11740910/81ecb247acb8a98d17610b99885dd22f.webp"
+      },
+      {
+       "n": "Knight Gundam",
+       "t": "SD",
+       "i": "11637563/04b8d22283706c662535112b3c43972f.webp"
       }
      ],
      "C": [
