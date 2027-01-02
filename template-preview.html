@@ -75,6 +75,7 @@ button:focus-visible,input:focus-visible{outline:2px solid var(--yellow);outline
 .card ul{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:6px}
 .src{font-family:var(--mono);font-size:12px;color:var(--muted)}
 .src a{color:var(--blue)}
+.notes .src{margin:12px 0 0;overflow-wrap:anywhere}
 .tiers{display:flex;flex-direction:column;gap:8px}
 .group-title{font-family:var(--display);font-weight:700;font-size:18px;letter-spacing:.06em;text-transform:uppercase;margin:14px 0 2px;display:flex;align-items:center;gap:8px}
 .group-title i{width:10px;height:10px;display:inline-block}
@@ -243,12 +244,11 @@ function render(){
   document.getElementById("ban").hidden=list.id!=="strongest";
   document.getElementById("feawrap").hidden=list.id==="strongest";
   tabsEl.innerHTML=LISTS.map(l=>`<button role="tab" id="tab-${l.id}" aria-selected="${l.id===cur}" data-id="${l.id}">${l.tab}</button>`).join("");
-  introEl.hidden=list.id==="strongest";
-  introEl.innerHTML=list.id==="strongest"?"":`<div class="card"><h2>${list.title}</h2>${list.about.map(p=>`<p>${p}</p>`).join("")}<p class="src">Source: <a href="${list.url}" target="_blank" rel="noopener">Game8 · ${list.url.replace("https://","")}</a> · updated ${list.updated}</p></div>`;
+  introEl.hidden=true;introEl.innerHTML="";
   const notesEl=document.getElementById("notes");
-  notesEl.hidden=!list.notes.length;
-  document.getElementById("layout").classList.toggle("nonotes",!list.notes.length);
-  notesEl.innerHTML=list.notes.length?`<h3>Latest notes</h3><ul>${list.notes.map(n=>`<li>${n}</li>`).join("")}</ul>`:"";
+  notesEl.hidden=false;
+  document.getElementById("layout").classList.remove("nonotes");
+  notesEl.innerHTML=`${list.notes.length?`<h3>Latest notes</h3><ul>${list.notes.map(n=>`<li>${n}</li>`).join("")}</ul>`:""}<p class="src">Source: <a href="${list.url}" target="_blank" rel="noopener">Game8 · ${list.url.replace("https://","")}</a> · updated ${list.updated}</p>`;
   let html="",total=0;
   if(list.rows&&openSer!=null&&list.rows[openSer]){
     const s=list.rows[openSer];
